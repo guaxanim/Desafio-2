@@ -1,0 +1,1509 @@
+﻿pedido_id,data_pedido,categoria,regiao,quantidade,preco_unitario,usou_cupom,desconto_percentual,frete
+PED-00001,2025-09-10,Moda,Nordeste,1,98.77,Não,0.0,0.0
+PED-00002,2025-05-04,Casa e decoração,Nordeste,2,124.73,Sim,0.1,9.9
+PED-00003,2025-07-05,Casa e decoração,Sudeste,1,154.29,Não,0.0,14.9
+PED-00004,2025-01-03,Moda,Norte,1,81.38,Sim,0.1,14.9
+PED-00005,2025-06-18,Moda,Nordeste,1,149.88,Não,0.0,24.9
+PED-00006,2025-06-28,Casa e decoração,Norte,1,99.46,Não,0.0,0.0
+PED-00007,2025-07-15,Moda,Nordeste,2,178.56,Não,0.0,14.9
+PED-00008,2025-09-20,Casa e decoração,Sudeste,1,100.26,Não,0.0,0.0
+PED-00009,2025-11-05,Moda,Sudeste,1,145.38,Não,0.0,9.9
+PED-00010,2025-12-07,Beleza,Nordeste,2,87.14,Não,0.0,14.9
+PED-00011,2025-12-04,Casa e decoração,Sudeste,1,130.1,Não,0.0,19.9
+PED-00012,2025-08-20,Eletrônicos,Sul,1,184.91,Não,0.0,0.0
+PED-00013,2025-10-12,Moda,Sudeste,2,95.04,Não,0.0,0.0
+PED-00014,2025-05-28,Livros,Sul,1,39.05,Sim,0.05,0.0
+PED-00015,2025-09-18,Moda,Nordeste,1,119.99,Sim,0.1,19.9
+PED-00016,2025-10-08,Beleza,Sul,1,89.57,Não,0.0,0.0
+PED-00017,2025-05-19,Casa e decoração,Nordeste,1,149.57,Sim,0.1,0.0
+PED-00018,2025-09-28,Casa e decoração,Sudeste,1,435.5,Não,0.0,14.9
+PED-00019,2025-02-08,Casa e decoração,Sudeste,3,106.9,Não,0.0,9.9
+PED-00020,2025-06-08,Beleza,Sudeste,1,78.92,Não,0.0,0.0
+PED-00021,2025-01-24,Moda,Nordeste,1,119.62,Não,0.0,14.9
+PED-00022,2025-11-21,Moda,Norte,1,82.43,Não,0.0,0.0
+PED-00023,2025-08-10,Moda,Nordeste,1,131.77,Sim,0.1,0.0
+PED-00024,2025-04-04,Casa e decoração,Sul,1,66.52,Não,0.0,9.9
+PED-00025,2025-02-02,Casa e decoração,Sul,3,117.87,Não,0.0,9.9
+PED-00026,2025-03-04,Eletrônicos,Sul,1,327.86,Sim,0.1,0.0
+PED-00027,2025-05-31,Moda,Sudeste,1,68.75,Não,0.0,14.9
+PED-00028,2025-10-03,Livros,Sudeste,1,55.17,Não,0.0,14.9
+PED-00029,2025-11-19,Eletrônicos,Sul,1,197.73,Sim,0.1,19.9
+PED-00030,2025-07-25,Eletrônicos,Sudeste,1,253.86,Não,0.0,19.9
+PED-00031,2025-11-06,Casa e decoração,Sudeste,1,274.08,Não,0.0,0.0
+PED-00032,2025-11-16,Casa e decoração,Sudeste,2,142.96,Não,0.0,14.9
+PED-00033,2025-05-22,Eletrônicos,Nordeste,2,988.94,Não,0.0,19.9
+PED-00034,2025-12-02,Moda,Sudeste,1,128.05,Não,0.0,0.0
+PED-00035,2025-12-10,Eletrônicos,Norte,1,426.96,Não,0.0,0.0
+PED-00036,2025-04-14,Beleza,Nordeste,1,77.94,Não,0.0,14.9
+PED-00037,2025-03-15,Eletrônicos,Sudeste,1,292.07,Não,0.0,9.9
+PED-00038,2025-08-26,Eletrônicos,Sudeste,1,388.39,Não,0.0,0.0
+PED-00039,2025-03-19,Beleza,Sul,1,80.5,Sim,0.1,14.9
+PED-00040,2025-12-13,Eletrônicos,Nordeste,1,448.49,Não,0.0,0.0
+PED-00041,2025-04-10,Moda,Centro-Oeste,1,232.47,Não,0.0,14.9
+PED-00042,2025-10-15,Casa e decoração,Sudeste,2,154.38,Não,0.0,14.9
+PED-00043,2025-03-15,Eletrônicos,Centro-Oeste,1,526.81,Sim,0.15,0.0
+PED-00044,2025-07-01,Beleza,Centro-Oeste,1,57.34,Sim,0.15,14.9
+PED-00045,2025-12-09,Beleza,Sudeste,1,59.66,Não,0.0,9.9
+PED-00046,2025-05-03,Eletrônicos,Nordeste,1,326.71,Sim,0.15,0.0
+PED-00047,2025-10-08,Moda,Nordeste,1,85.77,Não,0.0,9.9
+PED-00048,2025-08-30,Moda,Centro-Oeste,2,59.28,Não,0.0,14.9
+PED-00049,2025-08-06,Moda,Sudeste,1,154.4,Sim,0.15,0.0
+PED-00050,2025-07-12,Moda,Sudeste,2,97.38,Sim,0.05,19.9
+PED-00051,2025-08-02,Casa e decoração,Centro-Oeste,1,63.37,Não,0.0,24.9
+PED-00052,2025-03-14,Livros,Sudeste,1,33.2,Sim,0.1,24.9
+PED-00053,2025-08-18,Moda,Sudeste,1,97.93,Não,0.0,14.9
+PED-00054,2025-10-28,Moda,Nordeste,1,108.22,Não,0.0,0.0
+PED-00055,2025-09-07,Casa e decoração,Nordeste,2,78.52,Sim,0.15,9.9
+PED-00056,2025-10-18,Casa e decoração,Sudeste,1,226.82,Não,0.0,0.0
+PED-00057,2025-05-16,Eletrônicos,Sudeste,1,228.15,Sim,0.15,0.0
+PED-00058,2025-09-03,Livros,Sudeste,1,83.53,Não,0.0,14.9
+PED-00059,2025-12-25,Eletrônicos,Sudeste,1,297.08,Não,0.0,0.0
+PED-00060,2025-07-26,Moda,Sul,1,99.91,Não,0.0,0.0
+PED-00061,2025-12-15,Casa e decoração,Sul,2,157.39,Não,0.0,0.0
+PED-00062,2025-11-15,Eletrônicos,Sudeste,2,423.94,Não,0.0,14.9
+PED-00063,2025-05-26,Moda,Sul,1,140.62,Não,0.0,0.0
+PED-00064,2025-12-27,Moda,Centro-Oeste,1,64.99,Sim,0.05,14.9
+PED-00065,2025-01-20,Moda,Nordeste,1,127.01,Não,0.0,0.0
+PED-00066,2025-11-25,Moda,Sudeste,1,55.26,Não,0.0,19.9
+PED-00067,2025-03-27,Beleza,Nordeste,1,140.21,Não,0.0,14.9
+PED-00068,2025-09-08,Casa e decoração,Norte,1,128.67,Sim,0.15,14.9
+PED-00069,2025-03-12,Beleza,Sudeste,1,117.52,Sim,0.1,24.9
+PED-00070,2025-12-27,Livros,Sudeste,2,59.4,Não,0.0,0.0
+PED-00071,2025-09-20,Beleza,Nordeste,1,105.43,Não,0.0,0.0
+PED-00072,2025-06-09,Casa e decoração,Norte,1,65.04,Não,0.0,14.9
+PED-00073,2025-02-16,Casa e decoração,Sul,1,211.78,Não,0.0,0.0
+PED-00074,2025-04-14,Moda,Sudeste,1,104.41,Sim,0.2,9.9
+PED-00075,2025-08-06,Moda,Norte,1,119.94,Não,0.0,14.9
+PED-00076,2025-03-13,Casa e decoração,Nordeste,2,134.78,Não,0.0,9.9
+PED-00077,2025-01-14,Livros,Sudeste,2,55.61,Não,0.0,9.9
+PED-00078,2025-01-09,Livros,Sul,1,47.24,Não,0.0,14.9
+PED-00079,2025-02-26,Moda,Centro-Oeste,2,110.87,Sim,0.05,19.9
+PED-00080,2025-06-28,Moda,Centro-Oeste,1,97.19,Não,0.0,14.9
+PED-00081,2025-12-11,Eletrônicos,Nordeste,1,306.42,Não,0.0,19.9
+PED-00082,2025-09-14,Moda,Norte,2,123.49,Não,0.0,9.9
+PED-00083,2025-05-07,Casa e decoração,Sul,3,100.37,Não,0.0,14.9
+PED-00084,2025-09-09,Moda,Sul,1,59.64,Não,0.0,19.9
+PED-00085,2025-08-09,Beleza,Sudeste,1,129.68,Não,0.0,0.0
+PED-00086,2025-05-15,Eletrônicos,Nordeste,1,161.07,Sim,0.15,19.9
+PED-00087,2025-09-11,Eletrônicos,Sudeste,2,282.42,Não,0.0,0.0
+PED-00088,2025-03-07,Moda,Sudeste,1,93.74,Não,0.0,19.9
+PED-00089,2025-08-08,,Nordeste,2,174.75,Sim,0.1,0.0
+PED-00090,2025-12-21,Eletrônicos,Sudeste,1,353.49,Não,0.0,0.0
+PED-00091,2025-12-04,Casa e decoração,Sudeste,1,118.55,Sim,0.05,19.9
+PED-00092,2025-02-08,Moda,Sudeste,1,249.03,Não,0.0,0.0
+PED-00093,2025-02-06,Moda,Nordeste,1,87.82,Sim,0.1,9.9
+PED-00094,2025-09-10,Eletrônicos,Sudeste,1,310.67,Não,0.0,0.0
+PED-00095,2025-04-30,Casa e decoração,Sul,3,115.53,Não,0.0,14.9
+PED-00096,2025-03-12,Moda,Sul,2,88.27,Não,0.0,9.9
+PED-00097,2025-01-08,Eletrônicos,Sudeste,1,295.15,Não,0.0,14.9
+PED-00098,2025-01-01,Moda,Sudeste,1,174.15,Sim,0.05,0.0
+PED-00099,2025-05-24,Moda,Norte,2,100.14,Sim,0.05,14.9
+PED-00100,2025-05-26,Beleza,Sudeste,1,109.29,Não,0.0,19.9
+PED-00101,2025-05-21,Beleza,Sul,2,112.66,Sim,0.05,0.0
+PED-00102,2025-07-17,Casa e decoração,Centro-Oeste,2,95.03,Sim,0.15,14.9
+PED-00103,2025-11-16,Moda,Nordeste,1,41.93,Não,0.0,9.9
+PED-00104,2025-12-07,Casa e decoração,Centro-Oeste,2,152.6,Não,0.0,9.9
+PED-00105,2025-05-21,Moda,Sudeste,1,80.34,Não,0.0,14.9
+PED-00106,2025-04-20,Livros,Nordeste,2,46.78,Sim,0.15,24.9
+PED-00107,2025-01-26,Livros,Nordeste,1,69.97,Sim,0.1,14.9
+PED-00108,2025-12-28,Casa e decoração,Sudeste,1,91.12,Não,0.0,0.0
+PED-00109,2025-10-01,Eletrônicos,Norte,1,238.1,Sim,0.1,19.9
+PED-00110,2025-12-07,Casa e decoração,Sul,1,85.18,Sim,0.15,0.0
+PED-00111,2025-03-21,Eletrônicos,Sul,1,357.14,Sim,0.1,14.9
+PED-00112,2025-02-25,Casa e decoração,Sudeste,1,94.91,Sim,0.1,0.0
+PED-00113,2025-05-11,Eletrônicos,Sul,2,421.45,Não,0.0,14.9
+PED-00114,2025-04-05,Moda,Centro-Oeste,1,65.8,Não,0.0,9.9
+PED-00115,2025-08-01,Moda,Nordeste,1,117.4,Sim,0.1,0.0
+PED-00116,2025-06-30,Casa e decoração,Nordeste,1,320.07,Não,0.0,0.0
+PED-00117,2025-05-09,Casa e decoração,Nordeste,1,152.73,Sim,0.1,9.9
+PED-00118,2025-12-04,Eletrônicos,Nordeste,1,208.21,Não,0.0,19.9
+PED-00119,2025-08-15,Eletrônicos,Norte,1,608.22,Não,0.0,9.9
+PED-00120,2025-02-18,Livros,Sudeste,1,32.59,Não,0.0,9.9
+PED-00121,2025-08-30,Casa e decoração,Nordeste,3,96.01,Não,0.0,19.9
+PED-00122,2025-06-03,Casa e decoração,Sudeste,1,107.68,Sim,0.15,0.0
+PED-00123,2025-12-26,Eletrônicos,Sudeste,1,230.11,Sim,0.1,9.9
+PED-00124,2025-11-24,Livros,Sul,1,61.85,Não,0.0,9.9
+PED-00125,2025-11-12,Eletrônicos,Sudeste,1,539.27,Não,0.0,9.9
+PED-00126,2025-12-29,Livros,Nordeste,1,43.17,Não,0.0,19.9
+PED-00127,2025-01-19,Livros,Sul,2,51.81,Sim,0.1,0.0
+PED-00128,2025-02-10,Casa e decoração,Sul,1,417.0,Sim,0.1,9.9
+PED-00129,2025-04-27,Casa e decoração,Sudeste,1,92.77,Sim,0.1,9.9
+PED-00130,2025-05-05,Moda,Sul,1,139.88,Sim,0.2,0.0
+PED-00131,2025-04-24,Beleza,Sul,1,64.42,Não,0.0,0.0
+PED-00132,2025-07-24,Beleza,Nordeste,1,116.97,Não,0.0,0.0
+PED-00133,2025-09-09,Livros,Sudeste,1,72.71,Não,0.0,0.0
+PED-00134,2025-04-18,Moda,Sudeste,1,102.77,Sim,0.1,0.0
+PED-00135,2025-11-28,Livros,Nordeste,1,41.71,Não,0.0,9.9
+PED-00136,2025-04-17,Casa e decoração,Nordeste,3,108.18,Não,0.0,9.9
+PED-00137,2025-06-09,Casa e decoração,Centro-Oeste,2,327.91,Não,0.0,14.9
+PED-00138,2025-03-04,Eletrônicos,Nordeste,2,219.83,Não,0.0,0.0
+PED-00139,2025-05-23,Beleza,Sudeste,1,54.96,Não,0.0,19.9
+PED-00140,2025-12-24,Eletrônicos,Sudeste,2,196.04,Sim,0.15,9.9
+PED-00141,2025-05-27,Casa e decoração,Nordeste,1,57.27,Não,0.0,0.0
+PED-00142,2025-03-27,Beleza,Nordeste,2,25.46,Não,0.0,0.0
+PED-00143,2025-08-30,Moda,Sudeste,1,133.18,Não,0.0,0.0
+PED-00144,2025-08-22,Livros,Nordeste,2,57.51,Não,0.0,9.9
+PED-00145,2025-09-25,Beleza,Nordeste,1,117.81,Não,0.0,0.0
+PED-00146,2025-08-19,Livros,Nordeste,1,86.41,Não,0.0,14.9
+PED-00147,2025-06-07,Livros,Sul,1,67.03,Não,0.0,14.9
+PED-00148,2025-05-17,Casa e decoração,Nordeste,1,180.06,Não,0.0,0.0
+PED-00149,2025-03-19,Moda,Sul,2,114.95,Sim,0.05,0.0
+PED-00150,2025-07-03,Casa e decoração,Sul,2,111.97,Não,0.0,9.9
+PED-00151,2025-06-27,Moda,Nordeste,3,77.42,Sim,0.1,9.9
+PED-00152,2025-10-31,Casa e decoração,Centro-Oeste,2,251.54,Não,0.0,14.9
+PED-00153,2025-12-17,Casa e decoração,Nordeste,1,223.18,Não,0.0,9.9
+PED-00154,2025-12-12,Livros,Nordeste,3,27.72,Não,0.0,14.9
+PED-00155,2025-07-28,Livros,Sul,1,78.24,Não,0.0,0.0
+PED-00156,2025-08-22,Casa e decoração,Sudeste,1,118.47,Sim,0.1,0.0
+PED-00157,2025-08-06,Casa e decoração,Norte,1,260.18,Não,0.0,0.0
+PED-00158,2025-03-10,Casa e decoração,Sudeste,1,124.52,Sim,0.2,24.9
+PED-00159,2025-11-20,Casa e decoração,Nordeste,1,84.03,Não,0.0,0.0
+PED-00160,2025-02-10,Eletrônicos,Nordeste,1,172.94,Sim,0.15,24.9
+PED-00161,2025-03-14,Casa e decoração,Sudeste,1,124.74,Não,0.0,14.9
+PED-00162,2025-09-10,Moda,Sudeste,1,44.54,Não,0.0,14.9
+PED-00163,2025-07-15,Eletrônicos,Centro-Oeste,1,407.95,Não,0.0,19.9
+PED-00164,2025-11-26,Beleza,Sul,1,118.07,Não,0.0,0.0
+PED-00165,2025-06-08,Casa e decoração,Sudeste,1,56.81,Não,0.0,9.9
+PED-00166,2025-03-07,Moda,Sudeste,1,99.23,Não,0.0,19.9
+PED-00167,2025-01-07,Beleza,Norte,1,85.35,Sim,0.1,0.0
+PED-00168,2025-09-02,Moda,Norte,1,76.01,Não,0.0,14.9
+PED-00169,2025-09-10,Beleza,Nordeste,3,37.43,Não,0.0,0.0
+PED-00170,2025-09-20,Casa e decoração,Sudeste,1,90.83,Não,0.0,14.9
+PED-00171,2025-01-24,Eletrônicos,Sul,1,48.51,Sim,0.15,19.9
+PED-00172,2025-11-27,Moda,Centro-Oeste,1,96.17,Não,0.0,9.9
+PED-00173,2025-11-03,Moda,Nordeste,1,100.93,Não,0.0,9.9
+PED-00174,2025-06-26,Eletrônicos,Sul,2,257.66,Não,0.0,0.0
+PED-00175,2025-09-20,Moda,Nordeste,1,88.68,Sim,0.15,14.9
+PED-00176,2025-04-23,Casa e decoração,Sudeste,1,70.94,Sim,0.15,9.9
+PED-00177,2025-07-11,Casa e decoração,Nordeste,1,177.44,Não,0.0,24.9
+PED-00178,2025-05-12,Casa e decoração,Sudeste,1,110.95,Não,0.0,19.9
+PED-00179,2025-02-25,Moda,Norte,1,66.59,Não,0.0,14.9
+PED-00180,2025-09-20,Livros,Sudeste,1,46.67,Sim,0.05,0.0
+PED-00181,2025-12-05,Eletrônicos,Sul,2,288.7,Sim,0.05,14.9
+PED-00182,2025-09-06,Beleza,Sudeste,1,111.34,Não,0.0,14.9
+PED-00183,2025-09-15,Beleza,Sul,3,88.92,Não,0.0,0.0
+PED-00184,2025-06-25,Eletrônicos,Sul,1,265.01,Não,0.0,0.0
+PED-00185,2025-04-25,Eletrônicos,Nordeste,1,209.41,Não,0.0,0.0
+PED-00186,2025-11-26,Moda,Sudeste,1,67.95,Sim,0.15,19.9
+PED-00187,2025-08-11,Livros,Sudeste,1,37.67,Não,0.0,14.9
+PED-00188,2025-06-20,Moda,Sudeste,1,95.75,Sim,0.15,0.0
+PED-00189,2025-01-11,Eletrônicos,Sul,2,341.18,Não,0.0,9.9
+PED-00190,2025-12-25,Livros,Sul,1,84.82,Não,0.0,14.9
+PED-00191,2025-05-03,Moda,Sudeste,2,99.44,Não,0.0,0.0
+PED-00192,2025-11-26,Livros,Nordeste,1,38.2,Não,0.0,14.9
+PED-00193,2025-08-21,Eletrônicos,Sudeste,1,284.49,Não,0.0,14.9
+PED-00194,2025-06-30,Casa e decoração,Centro-Oeste,1,126.64,Sim,0.15,24.9
+PED-00195,2025-06-06,Livros,Sudeste,2,61.76,Sim,0.15,9.9
+PED-00196,2025-04-09,Eletrônicos,Sul,1,223.29,Não,0.0,0.0
+PED-00197,2025-02-07,Moda,Sudeste,1,168.4,Sim,0.1,0.0
+PED-00198,2025-01-03,Moda,Nordeste,1,70.05,Não,0.0,24.9
+PED-00199,2025-08-07,Moda,Sudeste,1,130.01,Não,0.0,0.0
+PED-00200,2025-10-09,Casa e decoração,Sudeste,2,160.9,Não,0.0,24.9
+PED-00201,2025-01-18,Casa e decoração,Nordeste,1,108.64,Não,0.0,19.9
+PED-00202,2025-09-06,Beleza,Centro-Oeste,2,87.74,Não,0.0,19.9
+PED-00203,2025-05-14,Livros,Sul,2,66.41,Não,0.0,14.9
+PED-00204,2025-12-24,Casa e decoração,Norte,1,73.38,Não,0.0,14.9
+PED-00205,2025-10-11,Eletrônicos,Sudeste,1,305.6,Sim,0.1,24.9
+PED-00206,2025-07-08,Eletrônicos,Centro-Oeste,3,179.61,Não,0.0,0.0
+PED-00207,2025-12-20,Casa e decoração,Nordeste,1,252.14,Sim,0.1,19.9
+PED-00208,2025-07-08,Moda,Sudeste,2,114.56,Não,0.0,14.9
+PED-00209,2025-07-03,Eletrônicos,Sudeste,1,268.13,Não,0.0,14.9
+PED-00210,2025-04-23,Moda,Sul,1,152.54,Sim,0.05,19.9
+PED-00211,2025-10-07,Livros,Sudeste,1,18.61,Não,0.0,19.9
+PED-00212,2025-02-22,Casa e decoração,Norte,1,175.71,Sim,0.2,14.9
+PED-00213,2025-10-11,Beleza,Sudeste,2,194.96,Não,0.0,0.0
+PED-00214,2025-03-22,Eletrônicos,Sudeste,1,300.86,Sim,0.1,0.0
+PED-00215,2025-05-24,Moda,Sudeste,1,79.55,Não,0.0,14.9
+PED-00216,2025-09-25,Casa e decoração,Nordeste,1,171.55,Sim,0.05,19.9
+PED-00217,2025-10-02,Casa e decoração,Sul,1,397.98,Não,0.0,14.9
+PED-00218,2025-02-18,Beleza,Sudeste,1,134.89,Não,0.0,9.9
+PED-00219,2025-03-07,Eletrônicos,Sudeste,1,326.0,Não,0.0,9.9
+PED-00220,2025-08-15,Casa e decoração,Sul,1,115.31,Sim,0.1,9.9
+PED-00221,2025-11-04,Eletrônicos,Norte,1,423.55,Não,0.0,9.9
+PED-00222,2025-03-28,Eletrônicos,Norte,1,260.51,Não,0.0,14.9
+PED-00223,2025-07-12,Casa e decoração,Sudeste,2,141.84,Sim,0.1,0.0
+PED-00224,2025-07-24,Eletrônicos,Sul,1,368.0,Sim,0.15,0.0
+PED-00225,2025-08-12,Moda,Nordeste,1,285.78,Não,0.0,19.9
+PED-00226,2025-07-17,Casa e decoração,Nordeste,1,60.13,Sim,0.1,0.0
+PED-00227,2025-04-23,Casa e decoração,Sudeste,1,111.4,Sim,0.05,9.9
+PED-00228,2025-05-31,Beleza,Sudeste,1,84.78,Não,0.0,0.0
+PED-00229,2025-03-06,Eletrônicos,Nordeste,1,194.58,Sim,0.1,0.0
+PED-00230,2025-02-19,Eletrônicos,Nordeste,1,228.06,Não,0.0,0.0
+PED-00231,2025-08-14,Moda,Sul,1,94.54,Não,0.0,14.9
+PED-00232,2025-09-17,Beleza,Nordeste,1,96.8,Sim,0.05,14.9
+PED-00233,2025-04-26,Eletrônicos,Norte,2,322.35,Não,0.0,0.0
+PED-00234,2025-11-09,Beleza,Nordeste,1,132.64,Não,0.0,0.0
+PED-00235,2025-07-27,Beleza,Sudeste,1,70.33,Não,0.0,14.9
+PED-00236,2025-02-23,Eletrônicos,Sudeste,2,444.82,Não,0.0,0.0
+PED-00237,2025-03-07,Moda,Nordeste,1,44.97,Não,0.0,0.0
+PED-00238,2025-02-02,Eletrônicos,Sul,1,218.08,Não,0.0,19.9
+PED-00239,2025-11-11,Casa e decoração,Sul,1,110.79,Não,0.0,0.0
+PED-00240,2025-03-08,Moda,Sudeste,3,132.71,Não,0.0,0.0
+PED-00241,2025-11-25,Moda,Sudeste,1,117.55,Não,0.0,0.0
+PED-00242,2025-07-24,Moda,Norte,1,60.6,Não,0.0,9.9
+PED-00243,2025-03-15,Casa e decoração,Sul,1,126.4,Não,0.0,19.9
+PED-00244,2025-05-10,Beleza,Centro-Oeste,1,92.85,Não,0.0,14.9
+PED-00245,2025-11-28,Eletrônicos,Nordeste,1,406.25,Sim,0.2,0.0
+PED-00246,2025-11-21,Moda,Centro-Oeste,1,131.48,Sim,0.1,9.9
+PED-00247,2025-05-18,Moda,Sudeste,1,90.33,Sim,0.1,14.9
+PED-00248,2025-03-19,Moda,Sudeste,2,123.8,Não,0.0,9.9
+PED-00249,2025-11-05,Casa e decoração,Sul,1,250.1,Não,0.0,14.9
+PED-00250,2025-05-26,Livros,Sudeste,1,32.93,Não,0.0,24.9
+PED-00251,2025-12-05,Casa e decoração,Sudeste,1,111.45,Não,0.0,0.0
+PED-00252,2025-09-25,Beleza,Nordeste,1,68.69,Sim,0.15,19.9
+PED-00253,2025-02-18,Moda,Sudeste,1,82.12,Não,0.0,19.9
+PED-00254,2025-08-19,Beleza,Sudeste,1,85.07,Não,0.0,0.0
+PED-00255,2025-06-17,Eletrônicos,Sudeste,1,97.07,Não,0.0,9.9
+PED-00256,2025-06-01,Beleza,Sudeste,1,83.34,Não,0.0,0.0
+PED-00257,2025-12-31,Beleza,Sudeste,1,32.12,Não,0.0,19.9
+PED-00258,2025-09-13,Casa e decoração,Sudeste,1,165.97,Não,0.0,24.9
+PED-00259,2025-11-16,Casa e decoração,Centro-Oeste,1,81.57,Sim,0.05,0.0
+PED-00260,2025-07-13,Eletrônicos,Sudeste,1,491.74,Sim,0.2,19.9
+PED-00261,2025-03-30,Moda,Norte,2,117.14,Não,0.0,0.0
+PED-00262,2025-07-05,Casa e decoração,Sudeste,2,151.45,Sim,0.1,24.9
+PED-00263,2025-11-25,Livros,Norte,2,64.84,Sim,0.1,14.9
+PED-00264,2025-08-22,,Nordeste,1,217.09,Sim,0.1,0.0
+PED-00265,2025-02-11,Beleza,Sul,1,30.32,Sim,0.2,14.9
+PED-00266,2025-03-14,Moda,Sudeste,1,93.85,Não,0.0,9.9
+PED-00267,2025-05-06,Casa e decoração,Sudeste,1,159.92,Não,0.0,24.9
+PED-00268,2025-12-03,Casa e decoração,Norte,1,216.6,Não,0.0,0.0
+PED-00269,2025-01-17,Beleza,Sul,1,126.38,Sim,0.05,24.9
+PED-00270,2025-11-23,Eletrônicos,Sudeste,1,249.57,Não,0.0,0.0
+PED-00271,2025-05-27,Beleza,Norte,2,62.92,Não,0.0,0.0
+PED-00272,2025-01-18,Moda,Centro-Oeste,1,75.08,Não,0.0,14.9
+PED-00273,2025-07-31,Eletrônicos,Nordeste,1,438.59,Não,0.0,14.9
+PED-00274,2025-09-26,Eletrônicos,Nordeste,1,463.9,Não,0.0,0.0
+PED-00275,2025-05-30,Livros,Norte,2,50.96,Sim,0.15,0.0
+PED-00276,2025-01-04,Moda,Norte,1,99.12,Sim,0.1,24.9
+PED-00277,2025-09-12,Eletrônicos,Sudeste,1,292.45,Não,0.0,9.9
+PED-00278,2025-04-12,Beleza,Nordeste,1,56.36,Sim,0.15,0.0
+PED-00279,2025-02-10,Casa e decoração,Sudeste,1,56.05,Sim,0.1,0.0
+PED-00280,2025-12-26,Moda,Nordeste,1,125.54,Sim,0.05,24.9
+PED-00281,2025-05-24,Eletrônicos,Nordeste,3,230.27,Não,0.0,0.0
+PED-00282,2025-10-03,Eletrônicos,Norte,1,192.86,Sim,0.05,14.9
+PED-00283,2025-02-23,Moda,Nordeste,2,119.03,Não,0.0,0.0
+PED-00284,2025-10-01,Casa e decoração,Nordeste,1,134.9,Não,0.0,19.9
+PED-00285,2025-08-09,Casa e decoração,Sudeste,2,105.13,Sim,0.05,9.9
+PED-00286,2025-09-22,Casa e decoração,Nordeste,1,89.39,Sim,0.05,14.9
+PED-00287,2025-04-05,Eletrônicos,Nordeste,1,410.26,Não,0.0,24.9
+PED-00288,2025-11-21,Moda,Nordeste,1,177.84,Sim,0.1,9.9
+PED-00289,2025-11-14,Casa e decoração,Sudeste,2,138.77,Não,0.0,14.9
+PED-00290,2025-11-22,Eletrônicos,Sudeste,1,190.68,Não,0.0,0.0
+PED-00291,2025-09-28,Casa e decoração,Sul,1,168.01,Sim,0.1,0.0
+PED-00292,2025-03-22,Casa e decoração,Nordeste,3,120.1,Não,0.0,0.0
+PED-00293,2025-11-22,Livros,Sudeste,1,81.39,Não,0.0,9.9
+PED-00294,2025-10-09,Livros,Sudeste,1,51.39,Não,0.0,9.9
+PED-00295,2025-09-25,Beleza,Sudeste,2,90.88,Não,0.0,0.0
+PED-00296,2025-07-09,Livros,Norte,1,38.54,Não,0.0,0.0
+PED-00297,2025-12-16,Eletrônicos,Sul,1,340.41,Não,0.0,0.0
+PED-00298,2025-03-15,Beleza,Sudeste,1,26.72,Não,0.0,19.9
+PED-00299,2025-07-04,Eletrônicos,Nordeste,1,220.27,Não,0.0,14.9
+PED-00300,2025-09-02,Livros,Sudeste,2,73.72,Não,0.0,14.9
+PED-00301,2025-11-29,Moda,Sudeste,2,56.57,Não,0.0,14.9
+PED-00302,2025-11-07,Moda,Sudeste,2,75.99,Não,0.0,19.9
+PED-00303,2025-12-05,Moda,Nordeste,2,341.89,Não,0.0,14.9
+PED-00304,2025-05-04,Livros,Sudeste,1,100.77,Não,0.0,19.9
+PED-00305,2025-12-26,Casa e decoração,Sudeste,2,89.14,Não,0.0,0.0
+PED-00306,2025-11-10,Casa e decoração,Nordeste,1,153.29,Sim,0.1,14.9
+PED-00307,2025-09-12,Livros,Norte,1,67.9,Não,0.0,9.9
+PED-00308,2025-12-20,Moda,Sudeste,1,124.83,Não,0.0,0.0
+PED-00309,2025-06-27,Beleza,Sudeste,1,42.61,Não,0.0,19.9
+PED-00310,2025-12-10,Eletrônicos,Sul,1,164.47,Não,0.0,19.9
+PED-00311,2025-05-10,Eletrônicos,Sudeste,1,769.45,Não,0.0,19.9
+PED-00312,2025-04-14,Beleza,Nordeste,1,40.91,Sim,0.1,19.9
+PED-00313,2025-11-04,Livros,Sudeste,1,68.37,Sim,0.1,24.9
+PED-00314,2025-10-05,Casa e decoração,Sudeste,1,175.62,Sim,0.1,14.9
+PED-00315,2025-06-19,Livros,Sudeste,1,21.56,Sim,0.1,0.0
+PED-00316,2025-07-27,Eletrônicos,Centro-Oeste,1,161.45,Sim,0.1,9.9
+PED-00317,2025-02-02,Casa e decoração,Sul,2,115.08,Não,0.0,0.0
+PED-00318,2025-02-02,Casa e decoração,Centro-Oeste,1,103.22,Não,0.0,0.0
+PED-00319,2025-07-27,Eletrônicos,Nordeste,1,565.03,Sim,0.05,19.9
+PED-00320,2025-04-16,Eletrônicos,Norte,1,503.93,Não,0.0,19.9
+PED-00321,2025-12-19,Moda,Centro-Oeste,1,95.91,Não,0.0,14.9
+PED-00322,2025-07-12,Moda,Nordeste,2,109.02,Sim,0.1,0.0
+PED-00323,2025-07-30,Moda,Nordeste,1,44.56,Sim,0.05,9.9
+PED-00324,2025-07-22,Eletrônicos,Nordeste,1,151.97,Sim,0.1,14.9
+PED-00325,2025-01-12,Livros,Nordeste,1,58.26,Não,0.0,0.0
+PED-00326,2025-04-13,Beleza,Nordeste,1,96.5,Não,0.0,19.9
+PED-00327,2025-07-28,Eletrônicos,Sudeste,1,463.29,Sim,0.05,24.9
+PED-00328,2025-06-28,Casa e decoração,Sudeste,1,103.54,Não,0.0,0.0
+PED-00329,2025-06-19,Moda,Sul,1,59.39,Sim,0.15,14.9
+PED-00330,2025-10-12,Moda,Nordeste,1,124.86,Sim,0.15,0.0
+PED-00331,2025-01-04,Eletrônicos,Sudeste,1,363.69,Sim,0.05,0.0
+PED-00332,2025-01-04,Eletrônicos,Nordeste,1,573.12,Não,0.0,19.9
+PED-00333,2025-12-10,Beleza,Sul,1,74.46,Sim,0.1,9.9
+PED-00334,2025-07-19,Casa e decoração,Norte,1,261.58,Não,0.0,14.9
+PED-00335,2025-12-03,Eletrônicos,Sudeste,1,253.14,Sim,0.15,14.9
+PED-00336,2025-01-09,Eletrônicos,Sudeste,1,421.23,Não,0.0,9.9
+PED-00337,2025-11-09,Moda,Norte,1,106.17,Sim,0.1,14.9
+PED-00338,2025-03-27,Livros,Sul,2,23.29,Não,0.0,19.9
+PED-00339,2025-06-19,Casa e decoração,Sul,1,89.22,Não,0.0,0.0
+PED-00340,2025-10-28,Moda,Sudeste,1,62.4,Não,0.0,0.0
+PED-00341,2025-11-26,Casa e decoração,Sudeste,1,69.97,Sim,0.05,9.9
+PED-00342,2025-12-28,Eletrônicos,Nordeste,1,249.13,Não,0.0,9.9
+PED-00343,2025-11-04,Casa e decoração,Sudeste,1,66.06,Não,0.0,14.9
+PED-00344,2025-05-21,Eletrônicos,Sudeste,1,621.83,Sim,0.15,19.9
+PED-00345,2025-11-23,Livros,Nordeste,1,83.3,Sim,0.1,0.0
+PED-00346,2025-06-12,Livros,Sudeste,1,59.16,Não,0.0,9.9
+PED-00347,2025-07-13,Casa e decoração,Norte,2,142.99,Não,0.0,9.9
+PED-00348,2025-11-04,Eletrônicos,Sudeste,2,249.54,Não,0.0,9.9
+PED-00349,2025-01-19,Casa e decoração,Sudeste,1,228.67,Não,0.0,0.0
+PED-00350,2025-06-29,Eletrônicos,Nordeste,1,721.62,Não,0.0,0.0
+PED-00351,2025-12-15,Moda,Norte,1,171.98,Sim,0.1,0.0
+PED-00352,2025-06-29,Moda,Sudeste,1,101.1,Não,0.0,0.0
+PED-00353,2025-12-11,Moda,Centro-Oeste,1,68.09,Não,0.0,0.0
+PED-00354,2025-12-13,Livros,Sudeste,1,40.35,Não,0.0,9.9
+PED-00355,2025-08-31,Casa e decoração,Sudeste,1,295.85,Sim,0.1,9.9
+PED-00356,2025-11-30,Casa e decoração,Sul,1,54.12,Sim,0.05,9.9
+PED-00357,2025-11-25,Casa e decoração,Nordeste,3,151.17,Sim,0.05,19.9
+PED-00358,2025-05-01,Casa e decoração,Nordeste,1,114.24,Sim,0.15,0.0
+PED-00359,2025-12-29,Moda,Sul,1,116.08,Não,0.0,14.9
+PED-00360,2025-05-10,Casa e decoração,Sudeste,3,94.3,Não,0.0,0.0
+PED-00361,2025-07-21,Moda,Nordeste,2,124.5,Não,0.0,0.0
+PED-00362,2025-12-21,Livros,Centro-Oeste,1,64.84,Sim,0.15,19.9
+PED-00363,2025-11-05,Moda,Centro-Oeste,2,95.98,Sim,0.15,24.9
+PED-00364,2025-11-07,Eletrônicos,Sudeste,2,163.77,Sim,0.15,9.9
+PED-00365,2025-07-07,Casa e decoração,Sul,1,102.5,Não,0.0,14.9
+PED-00366,2025-11-28,Moda,Sudeste,1,85.18,Não,0.0,9.9
+PED-00367,2025-11-08,Livros,Sudeste,1,33.21,Sim,0.1,9.9
+PED-00368,2025-10-19,Moda,Sul,1,133.26,Sim,0.15,0.0
+PED-00369,2025-04-19,Moda,Nordeste,1,88.81,Não,0.0,19.9
+PED-00370,2025-01-06,Moda,Centro-Oeste,1,72.13,Sim,0.05,19.9
+PED-00371,2025-11-16,Casa e decoração,Norte,1,229.89,Sim,0.1,0.0
+PED-00372,2025-11-12,Eletrônicos,Nordeste,1,331.97,Não,0.0,14.9
+PED-00373,2025-03-22,Beleza,Sul,1,44.79,Não,0.0,0.0
+PED-00374,2025-11-29,Moda,Nordeste,1,71.74,Não,0.0,0.0
+PED-00375,2025-11-18,Eletrônicos,Sudeste,1,96.97,Sim,0.05,24.9
+PED-00376,2025-06-19,Beleza,Nordeste,1,72.32,Não,0.0,14.9
+PED-00377,2025-05-21,Eletrônicos,Sudeste,1,144.52,Não,0.0,9.9
+PED-00378,2025-04-24,Livros,Norte,2,17.12,Sim,0.1,9.9
+PED-00379,2025-01-20,Eletrônicos,Centro-Oeste,1,529.58,Não,0.0,14.9
+PED-00380,2025-12-05,Casa e decoração,Sul,2,112.57,Não,0.0,9.9
+PED-00381,2025-04-02,Eletrônicos,Sudeste,1,310.27,Sim,0.1,19.9
+PED-00382,2025-09-09,Eletrônicos,Sudeste,3,309.86,Não,0.0,19.9
+PED-00383,2025-08-24,Moda,Sul,1,188.83,Não,0.0,0.0
+PED-00384,2025-03-19,Casa e decoração,Sudeste,4,54.0,Não,0.0,14.9
+PED-00385,2025-04-04,Eletrônicos,Nordeste,3,211.47,Não,0.0,9.9
+PED-00386,2025-08-26,Livros,Sudeste,1,46.47,Não,0.0,9.9
+PED-00387,2025-09-26,Moda,Nordeste,1,89.54,Não,0.0,0.0
+PED-00388,2025-11-22,Moda,Norte,2,84.32,Não,0.0,14.9
+PED-00389,2025-12-04,Casa e decoração,Sul,1,102.5,Sim,0.15,9.9
+PED-00390,2025-07-06,Beleza,Sudeste,1,50.03,Não,0.0,0.0
+PED-00391,2025-07-01,Beleza,Sudeste,1,60.75,Não,0.0,19.9
+PED-00392,2025-05-10,Eletrônicos,Sudeste,1,216.39,Não,0.0,14.9
+PED-00393,2025-02-01,Eletrônicos,Sudeste,2,210.63,Não,0.0,9.9
+PED-00394,2025-09-12,Moda,Nordeste,2,58.78,Sim,0.1,14.9
+PED-00395,2025-11-20,Casa e decoração,Sudeste,2,69.25,Não,0.0,0.0
+PED-00396,2025-05-29,Moda,Nordeste,1,41.73,Sim,0.05,0.0
+PED-00397,2025-08-08,Casa e decoração,Sudeste,1,120.62,Sim,0.1,14.9
+PED-00398,2025-11-14,Eletrônicos,Sudeste,2,477.68,Não,0.0,14.9
+PED-00399,2025-09-14,Moda,Norte,2,85.94,Não,0.0,19.9
+PED-00400,2025-12-25,Eletrônicos,Sudeste,3,334.24,Não,0.0,19.9
+PED-00401,2025-09-09,Moda,Nordeste,1,124.84,Sim,0.05,0.0
+PED-00402,2025-07-27,Eletrônicos,Nordeste,1,295.98,Não,0.0,14.9
+PED-00403,2025-05-21,Moda,Sudeste,2,132.51,Não,0.0,19.9
+PED-00404,2025-03-08,Casa e decoração,Sul,1,127.79,Sim,0.1,9.9
+PED-00405,2025-12-12,Casa e decoração,Nordeste,1,261.42,Sim,0.1,19.9
+PED-00406,2025-08-23,Eletrônicos,Nordeste,1,481.98,Não,0.0,0.0
+PED-00407,2025-11-06,Casa e decoração,Sul,2,101.53,Sim,0.1,24.9
+PED-00408,2025-04-06,Beleza,Sudeste,2,60.92,Não,0.0,14.9
+PED-00409,2025-06-01,Moda,Norte,1,248.35,Sim,0.1,0.0
+PED-00410,2025-05-09,Casa e decoração,Nordeste,1,315.18,Não,0.0,9.9
+PED-00411,2025-11-25,Casa e decoração,Nordeste,1,123.07,Não,0.0,0.0
+PED-00412,2025-12-05,Casa e decoração,Sul,1,128.09,Não,0.0,14.9
+PED-00413,2025-02-13,Moda,Sul,1,94.08,Não,0.0,0.0
+PED-00414,2025-08-03,Eletrônicos,Centro-Oeste,1,163.96,Sim,0.15,0.0
+PED-00415,2025-10-10,Beleza,Centro-Oeste,1,129.34,Sim,0.2,0.0
+PED-00416,2025-11-22,Livros,Nordeste,1,49.89,Não,0.0,19.9
+PED-00417,2025-09-12,Eletrônicos,Norte,1,349.91,Não,0.0,0.0
+PED-00418,2025-10-31,Eletrônicos,Sudeste,1,330.04,Não,0.0,0.0
+PED-00419,2025-12-12,Casa e decoração,Norte,3,270.35,Não,0.0,14.9
+PED-00420,2025-06-18,Moda,Centro-Oeste,1,139.68,Não,0.0,0.0
+PED-00421,2025-10-30,Livros,Nordeste,1,62.48,Sim,0.05,0.0
+PED-00422,2025-09-04,Casa e decoração,Nordeste,2,290.56,Não,0.0,14.9
+PED-00423,2025-04-12,Casa e decoração,Sul,2,227.24,Não,0.0,24.9
+PED-00424,2025-10-21,Moda,Sudeste,1,55.67,Sim,0.1,9.9
+PED-00425,2025-03-11,Moda,Sudeste,1,184.21,Sim,0.1,0.0
+PED-00426,2025-08-23,Moda,Sudeste,2,66.71,Não,0.0,14.9
+PED-00427,2025-01-13,Eletrônicos,Sudeste,1,448.99,Não,0.0,14.9
+PED-00428,2025-10-12,Livros,Sudeste,2,58.71,Sim,0.1,0.0
+PED-00429,2025-10-18,Moda,Sul,1,171.8,Não,0.0,14.9
+PED-00430,2025-04-18,Beleza,Nordeste,1,119.71,Sim,0.1,14.9
+PED-00431,2025-06-10,Moda,Nordeste,1,85.61,Sim,0.15,14.9
+PED-00432,2025-02-15,Livros,Sul,1,113.35,Sim,0.15,0.0
+PED-00433,2025-09-25,Livros,Sul,1,45.26,Não,0.0,14.9
+PED-00434,2025-08-18,Livros,Nordeste,1,75.87,Sim,0.05,14.9
+PED-00435,2025-04-25,Moda,Norte,2,124.97,Não,0.0,0.0
+PED-00436,2025-10-31,Beleza,Sudeste,2,66.36,Não,0.0,14.9
+PED-00437,2025-06-06,Casa e decoração,Sudeste,1,416.31,Não,0.0,0.0
+PED-00438,2025-02-27,Casa e decoração,Nordeste,1,47.82,Não,0.0,14.9
+PED-00439,2025-08-08,Moda,Norte,1,81.37,Sim,0.05,9.9
+PED-00440,2025-03-26,Moda,Sul,1,137.47,Não,0.0,0.0
+PED-00441,2025-07-16,Casa e decoração,Centro-Oeste,1,152.71,Não,0.0,14.9
+PED-00442,2025-05-29,Moda,Sudeste,1,95.62,Sim,0.15,0.0
+PED-00443,2025-06-08,Casa e decoração,Sudeste,1,111.23,Não,0.0,9.9
+PED-00444,2025-02-21,Casa e decoração,Sul,1,364.59,Não,0.0,14.9
+PED-00445,2025-03-16,Eletrônicos,Nordeste,1,491.57,Sim,0.1,0.0
+PED-00446,2025-06-02,Casa e decoração,Nordeste,1,89.62,Não,0.0,0.0
+PED-00447,2025-12-20,Moda,Norte,1,155.1,Não,0.0,19.9
+PED-00448,2025-12-06,Livros,Sudeste,1,33.72,Sim,0.1,0.0
+PED-00449,2025-07-03,Casa e decoração,Sudeste,1,109.21,Sim,0.15,19.9
+PED-00450,2025-09-13,Moda,Sudeste,1,145.99,Não,0.0,19.9
+PED-00451,2025-01-18,Livros,Centro-Oeste,1,74.8,Não,0.0,0.0
+PED-00452,2025-06-14,Livros,Nordeste,1,61.99,Não,0.0,14.9
+PED-00453,2025-04-30,Moda,Sudeste,1,91.08,Sim,0.1,0.0
+PED-00454,2025-10-18,Beleza,Norte,1,69.13,Sim,0.15,0.0
+PED-00455,2025-08-06,Beleza,Sudeste,1,100.55,Sim,0.15,14.9
+PED-00456,2025-09-05,Moda,Sul,1,118.42,Não,0.0,19.9
+PED-00457,2025-02-21,Casa e decoração,Sul,1,74.62,Não,0.0,0.0
+PED-00458,2025-02-21,Moda,Sudeste,1,68.41,Sim,0.1,0.0
+PED-00459,2025-10-23,Casa e decoração,Sudeste,1,117.68,Sim,0.1,14.9
+PED-00460,2025-05-03,Eletrônicos,Sudeste,2,176.79,Sim,0.15,14.9
+PED-00461,2025-02-25,Livros,Sudeste,2,32.85,Sim,0.1,14.9
+PED-00462,2025-09-14,Livros,Centro-Oeste,1,59.45,Não,0.0,14.9
+PED-00463,2025-11-01,Livros,Nordeste,2,34.91,Não,0.0,0.0
+PED-00464,2025-01-07,Eletrônicos,Norte,1,283.04,Sim,0.15,14.9
+PED-00465,2025-03-28,Beleza,Sudeste,1,41.15,Não,0.0,24.9
+PED-00466,2025-01-10,Moda,Nordeste,2,90.84,Sim,0.15,14.9
+PED-00467,2025-12-18,Livros,Sul,1,46.65,Sim,0.1,0.0
+PED-00468,2025-06-07,Eletrônicos,Sul,2,163.92,Não,0.0,0.0
+PED-00469,2025-09-27,Eletrônicos,Nordeste,1,306.77,Não,0.0,0.0
+PED-00470,2025-07-29,Livros,Nordeste,2,79.52,Não,0.0,19.9
+PED-00471,2025-10-31,Livros,Sul,2,36.62,Não,0.0,19.9
+PED-00472,2025-09-20,Eletrônicos,Sudeste,1,349.14,Não,0.0,0.0
+PED-00473,2025-01-01,Moda,Nordeste,1,144.9,Não,0.0,9.9
+PED-00474,2025-11-28,Eletrônicos,Sudeste,1,598.35,Não,0.0,14.9
+PED-00475,2025-12-09,Eletrônicos,Nordeste,2,211.34,Sim,0.05,19.9
+PED-00476,2025-03-09,Eletrônicos,Sul,2,191.39,Sim,0.15,9.9
+PED-00477,2025-07-24,Casa e decoração,Sudeste,2,237.71,Não,0.0,9.9
+PED-00478,2025-03-28,Moda,Sudeste,1,73.54,Não,0.0,14.9
+PED-00479,2025-08-26,Eletrônicos,Sudeste,1,174.76,Não,0.0,19.9
+PED-00480,2025-04-25,Livros,Nordeste,1,37.7,Não,0.0,0.0
+PED-00481,2025-07-21,Beleza,Centro-Oeste,1,73.8,Não,0.0,14.9
+PED-00482,2025-02-14,Moda,Sul,2,182.29,Sim,0.05,0.0
+PED-00483,2025-10-31,Moda,Nordeste,1,30.24,Não,0.0,14.9
+PED-00484,2025-03-21,Casa e decoração,Sul,1,159.9,Não,0.0,0.0
+PED-00485,2025-06-15,Beleza,Nordeste,1,33.07,Não,0.0,0.0
+PED-00486,2025-07-06,Eletrônicos,Centro-Oeste,3,329.29,Não,0.0,0.0
+PED-00487,2025-09-28,Eletrônicos,Nordeste,1,309.05,Não,0.0,14.9
+PED-00488,2025-08-06,Eletrônicos,Sudeste,2,450.57,Não,0.0,24.9
+PED-00489,2025-05-28,Moda,Sudeste,2,48.38,Não,0.0,9.9
+PED-00490,2025-08-31,Beleza,Nordeste,1,45.2,Não,0.0,0.0
+PED-00491,2025-11-18,Livros,Centro-Oeste,1,77.8,Sim,0.1,14.9
+PED-00492,2025-02-22,Casa e decoração,Centro-Oeste,2,42.77,Não,0.0,24.9
+PED-00493,2025-09-19,Livros,Sudeste,2,66.59,Sim,0.1,14.9
+PED-00494,2025-12-05,Livros,Nordeste,1,69.74,Não,0.0,14.9
+PED-00495,2025-01-07,Casa e decoração,Sudeste,1,258.03,Não,0.0,9.9
+PED-00496,2025-10-22,Eletrônicos,Sudeste,3,785.61,Sim,0.15,0.0
+PED-00497,2025-08-31,Moda,Sudeste,2,133.64,Não,0.0,14.9
+PED-00498,2025-11-22,Casa e decoração,Sudeste,1,60.67,Não,0.0,9.9
+PED-00499,2025-04-16,Livros,Sudeste,1,34.5,Sim,0.1,0.0
+PED-00500,2025-01-30,Moda,Nordeste,1,79.77,Sim,0.05,0.0
+PED-00501,2025-08-23,Beleza,Sudeste,1,77.95,Sim,0.15,24.9
+PED-00502,2025-08-09,Casa e decoração,Sudeste,2,242.21,Não,0.0,0.0
+PED-00503,2025-08-26,Moda,Sul,1,97.15,Sim,0.05,0.0
+PED-00504,2025-12-03,Beleza,Centro-Oeste,1,104.52,Não,0.0,24.9
+PED-00505,2025-07-19,Eletrônicos,Nordeste,1,343.67,Não,0.0,9.9
+PED-00506,2025-12-21,Beleza,Nordeste,1,78.89,Não,0.0,19.9
+PED-00507,2025-10-23,Casa e decoração,Sudeste,1,102.24,Sim,0.15,19.9
+PED-00508,2025-12-17,Beleza,Sudeste,2,52.14,Não,0.0,19.9
+PED-00509,2025-11-28,Eletrônicos,Nordeste,1,182.32,Sim,0.05,14.9
+PED-00510,2025-10-31,Moda,Nordeste,2,90.47,Sim,0.1,24.9
+PED-00511,2025-11-03,Beleza,Nordeste,1,90.38,Não,0.0,0.0
+PED-00512,2025-08-29,Moda,Sudeste,1,78.63,Não,0.0,9.9
+PED-00513,2025-03-27,Eletrônicos,Sudeste,1,287.31,Não,0.0,19.9
+PED-00514,2025-11-02,Livros,Nordeste,1,136.73,Não,0.0,14.9
+PED-00515,2025-12-04,Beleza,Sudeste,1,138.92,Sim,0.15,24.9
+PED-00516,2025-01-09,Moda,Sul,1,146.53,Não,0.0,0.0
+PED-00517,2025-05-06,Eletrônicos,Norte,1,373.02,Não,0.0,14.9
+PED-00518,2025-07-14,Livros,Sudeste,1,27.15,Não,0.0,0.0
+PED-00519,2025-08-02,Moda,Nordeste,1,174.21,Sim,0.1,9.9
+PED-00520,2025-01-03,Casa e decoração,Nordeste,1,94.41,Não,0.0,19.9
+PED-00521,2025-04-29,Eletrônicos,Nordeste,4,168.85,Não,0.0,9.9
+PED-00522,2025-01-18,Eletrônicos,Nordeste,1,667.6,Sim,0.1,14.9
+PED-00523,2025-09-08,Eletrônicos,Nordeste,1,185.2,Sim,0.15,19.9
+PED-00524,2025-06-26,Moda,Centro-Oeste,1,125.62,Sim,0.15,19.9
+PED-00525,2025-12-06,Moda,Sudeste,1,98.93,Não,0.0,9.9
+PED-00526,2025-11-20,Moda,Norte,1,76.28,Sim,0.15,9.9
+PED-00527,2025-03-14,Moda,Sul,3,159.64,Sim,0.15,0.0
+PED-00528,2025-09-24,Livros,Nordeste,1,50.89,Não,0.0,0.0
+PED-00529,2025-10-23,Beleza,Sul,1,27.94,Não,0.0,19.9
+PED-00530,2025-09-28,Moda,Norte,4,152.69,Sim,0.1,14.9
+PED-00531,2025-09-08,Beleza,Sudeste,3,96.31,Não,0.0,0.0
+PED-00532,2025-02-20,Eletrônicos,Norte,3,135.81,Sim,0.15,9.9
+PED-00533,2025-06-13,Casa e decoração,Nordeste,1,93.64,Sim,0.05,24.9
+PED-00534,2025-04-20,Moda,Norte,1,71.33,Sim,0.05,14.9
+PED-00535,2025-09-07,Eletrônicos,Sudeste,1,224.5,Sim,0.15,14.9
+PED-00536,2025-09-17,Eletrônicos,Sul,1,205.67,Não,0.0,14.9
+PED-00537,2025-06-21,Casa e decoração,Nordeste,1,189.23,Não,0.0,0.0
+PED-00538,2025-01-04,Eletrônicos,Nordeste,1,228.82,Não,0.0,0.0
+PED-00539,2025-12-17,Eletrônicos,Sudeste,1,234.0,Sim,0.05,14.9
+PED-00540,2025-07-11,Eletrônicos,Sul,1,256.49,Sim,0.05,0.0
+PED-00541,2025-03-25,Casa e decoração,Nordeste,1,189.46,Sim,0.1,0.0
+PED-00542,2025-12-04,Beleza,Nordeste,3,99.34,Não,0.0,0.0
+PED-00543,2025-07-14,Casa e decoração,Nordeste,2,106.21,Não,0.0,9.9
+PED-00544,2025-02-08,Beleza,Nordeste,1,161.77,Não,0.0,9.9
+PED-00545,2025-09-27,Eletrônicos,Sudeste,1,472.84,Sim,0.1,24.9
+PED-00546,2025-03-28,Eletrônicos,Norte,1,252.03,Não,0.0,9.9
+PED-00547,2025-07-29,Beleza,Nordeste,2,45.97,Não,0.0,0.0
+PED-00548,2025-09-12,Livros,Sudeste,1,29.58,Sim,0.1,14.9
+PED-00549,2025-12-27,Eletrônicos,Sul,2,718.85,Não,0.0,19.9
+PED-00550,2025-08-20,Beleza,Nordeste,1,51.19,Não,0.0,0.0
+PED-00551,2025-01-11,Moda,Sul,1,97.01,Sim,0.15,0.0
+PED-00552,2025-02-23,Beleza,Sudeste,2,47.7,Sim,0.05,9.9
+PED-00553,2025-08-27,Casa e decoração,Sudeste,1,135.77,Não,0.0,0.0
+PED-00554,2025-07-21,Casa e decoração,Norte,1,69.34,Não,0.0,24.9
+PED-00555,2025-01-04,Moda,Sul,1,70.34,Não,0.0,0.0
+PED-00556,2025-06-25,Livros,Nordeste,2,41.91,Sim,0.2,19.9
+PED-00557,2025-01-02,Eletrônicos,Centro-Oeste,1,308.49,Não,0.0,9.9
+PED-00558,2025-06-11,Moda,Sudeste,2,112.13,Sim,0.05,19.9
+PED-00559,2025-12-07,Beleza,Sudeste,1,53.64,Não,0.0,0.0
+PED-00560,2025-06-22,Eletrônicos,Sul,1,475.83,Não,0.0,19.9
+PED-00561,2025-05-24,Beleza,Sudeste,1,70.83,Sim,0.1,19.9
+PED-00562,2025-12-18,Casa e decoração,Sudeste,1,56.43,Não,0.0,0.0
+PED-00563,2025-01-23,Moda,Norte,1,50.44,Não,0.0,24.9
+PED-00564,2025-09-19,Casa e decoração,Sudeste,1,127.44,Sim,0.05,0.0
+PED-00565,2025-07-18,Casa e decoração,Nordeste,1,123.24,Não,0.0,14.9
+PED-00566,2025-07-27,Beleza,Sudeste,1,68.36,Não,0.0,0.0
+PED-00567,2025-06-26,Livros,Sul,4,42.87,Sim,0.1,14.9
+PED-00568,2025-10-31,Beleza,Nordeste,1,29.04,Não,0.0,19.9
+PED-00569,2025-05-25,Eletrônicos,Sudeste,1,153.21,Sim,0.05,19.9
+PED-00570,2025-10-25,Moda,Sudeste,1,84.98,Não,0.0,9.9
+PED-00571,2025-01-19,Casa e decoração,Sudeste,1,198.24,Sim,0.05,24.9
+PED-00572,2025-05-18,Casa e decoração,Sudeste,2,222.95,Sim,0.1,0.0
+PED-00573,2025-07-30,Casa e decoração,Sudeste,1,197.49,Não,0.0,9.9
+PED-00574,2025-08-04,Casa e decoração,Sudeste,1,132.51,Não,0.0,0.0
+PED-00575,2025-01-25,Eletrônicos,Sul,1,151.73,Não,0.0,14.9
+PED-00576,2025-09-04,Livros,Nordeste,2,42.19,Não,0.0,0.0
+PED-00577,2025-06-14,Moda,Sudeste,1,122.43,Não,0.0,14.9
+PED-00578,2025-07-18,Casa e decoração,Sul,1,121.16,Não,0.0,24.9
+PED-00579,2025-12-10,Eletrônicos,Sudeste,1,280.71,Não,0.0,19.9
+PED-00580,2025-09-19,Eletrônicos,Nordeste,1,498.1,Não,0.0,9.9
+PED-00581,2025-12-24,Moda,Sul,1,148.84,Sim,0.1,19.9
+PED-00582,2025-04-13,Moda,Norte,1,83.92,Não,0.0,0.0
+PED-00583,2025-12-02,Casa e decoração,Sudeste,1,82.8,Não,0.0,0.0
+PED-00584,2025-07-19,Casa e decoração,Sudeste,1,84.17,Não,0.0,19.9
+PED-00585,2025-02-16,Eletrônicos,Sudeste,1,209.26,Não,0.0,0.0
+PED-00586,2025-01-24,Moda,Nordeste,2,95.46,Sim,0.1,9.9
+PED-00587,2025-04-17,Casa e decoração,Nordeste,2,140.89,Não,0.0,14.9
+PED-00588,2025-08-02,Moda,Nordeste,1,141.25,Não,0.0,14.9
+PED-00589,2025-02-28,Casa e decoração,Sudeste,1,66.25,Não,0.0,0.0
+PED-00590,2025-01-19,Casa e decoração,Norte,3,480.75,Não,0.0,14.9
+PED-00591,2025-02-23,Moda,Nordeste,1,156.77,Não,0.0,0.0
+PED-00592,2025-02-05,Beleza,Sudeste,1,98.09,Não,0.0,14.9
+PED-00593,2025-11-29,Casa e decoração,Sudeste,2,170.43,Não,0.0,14.9
+PED-00594,2025-05-29,Moda,Sudeste,2,90.73,Não,0.0,19.9
+PED-00595,2025-07-07,Livros,Sudeste,1,45.47,Não,0.0,0.0
+PED-00596,2025-04-14,Beleza,Centro-Oeste,1,59.56,Sim,0.1,14.9
+PED-00597,2025-09-12,Casa e decoração,Nordeste,1,117.68,Não,0.0,14.9
+PED-00598,2025-01-13,Moda,Sudeste,3,61.49,Sim,0.1,9.9
+PED-00599,2025-09-07,Eletrônicos,Sul,3,160.06,Não,0.0,9.9
+PED-00600,2025-12-20,Casa e decoração,Sudeste,2,126.36,Sim,0.15,0.0
+PED-00601,2025-11-21,Livros,Norte,1,67.69,Não,0.0,0.0
+PED-00602,2025-06-02,Casa e decoração,Norte,1,130.2,Não,0.0,19.9
+PED-00603,2025-09-11,Moda,Sudeste,2,81.85,Não,0.0,0.0
+PED-00604,2025-01-30,Moda,Nordeste,1,96.81,Não,0.0,14.9
+PED-00605,2025-04-11,Casa e decoração,Centro-Oeste,1,291.72,Não,0.0,0.0
+PED-00606,2025-02-17,Moda,Sudeste,1,102.09,Sim,0.05,9.9
+PED-00607,2025-03-06,Casa e decoração,Nordeste,4,115.19,Sim,0.15,0.0
+PED-00608,2025-02-01,Casa e decoração,Nordeste,1,341.79,Não,0.0,19.9
+PED-00609,2025-11-16,Eletrônicos,Nordeste,1,188.68,Não,0.0,0.0
+PED-00610,2025-09-02,Moda,Sul,1,71.69,Não,0.0,0.0
+PED-00611,2025-04-08,Casa e decoração,Nordeste,1,126.9,Não,0.0,14.9
+PED-00612,2025-08-17,Casa e decoração,Centro-Oeste,1,129.05,Não,0.0,0.0
+PED-00613,2025-10-12,Casa e decoração,Sudeste,1,98.61,Não,0.0,9.9
+PED-00614,2025-05-11,Eletrônicos,Sul,1,245.32,Sim,0.1,0.0
+PED-00615,2025-12-10,Moda,Centro-Oeste,1,146.77,Não,0.0,19.9
+PED-00616,2025-01-18,Casa e decoração,Nordeste,3,138.52,Sim,0.15,24.9
+PED-00617,2025-07-27,Eletrônicos,Nordeste,2,339.43,Sim,0.05,19.9
+PED-00618,2025-10-16,Livros,Sudeste,2,56.83,Não,0.0,9.9
+PED-00619,2025-12-29,Moda,Norte,1,66.4,Não,0.0,19.9
+PED-00620,2025-09-28,Casa e decoração,Sudeste,1,71.6,Não,0.0,24.9
+PED-00621,2025-12-16,Casa e decoração,Sudeste,1,63.67,Não,0.0,14.9
+PED-00622,2025-10-05,Moda,Nordeste,1,48.55,Sim,0.15,9.9
+PED-00623,2025-07-27,Livros,Sudeste,1,47.12,Sim,0.15,14.9
+PED-00624,2025-06-19,Casa e decoração,Sudeste,1,142.77,Sim,0.1,0.0
+PED-00625,2025-04-25,Moda,Nordeste,1,80.63,Não,0.0,14.9
+PED-00626,2025-11-29,Eletrônicos,Sudeste,1,150.35,Sim,0.05,0.0
+PED-00627,2025-01-25,Livros,Sudeste,1,72.35,Sim,0.05,0.0
+PED-00628,2025-09-11,Casa e decoração,Nordeste,1,120.92,Não,0.0,0.0
+PED-00629,2025-11-19,Eletrônicos,Sul,1,204.59,Sim,0.1,0.0
+PED-00630,2025-10-28,Casa e decoração,Nordeste,1,124.02,Não,0.0,14.9
+PED-00631,2025-05-19,Casa e decoração,Sul,1,115.31,Sim,0.05,19.9
+PED-00632,2025-11-06,Moda,Nordeste,1,80.53,Sim,0.1,9.9
+PED-00633,2025-11-08,Casa e decoração,Sudeste,1,196.72,Não,0.0,24.9
+PED-00634,2025-07-01,Moda,Nordeste,1,126.21,Não,0.0,14.9
+PED-00635,2025-03-21,Livros,Nordeste,1,42.6,Sim,0.1,9.9
+PED-00636,2025-10-11,Livros,Sudeste,1,102.09,Não,0.0,0.0
+PED-00637,2025-02-03,Beleza,Sul,1,61.16,Sim,0.1,0.0
+PED-00638,2025-09-11,Beleza,Sul,1,105.97,Não,0.0,9.9
+PED-00639,2025-04-23,Moda,Sudeste,2,128.23,Não,0.0,19.9
+PED-00640,2025-07-02,Eletrônicos,Sul,1,179.47,Sim,0.1,19.9
+PED-00641,2025-12-22,Moda,Centro-Oeste,1,70.63,Não,0.0,24.9
+PED-00642,2025-03-29,Moda,Norte,3,43.76,Não,0.0,24.9
+PED-00643,2025-07-09,Beleza,Sudeste,3,63.54,Não,0.0,0.0
+PED-00644,2025-11-01,Casa e decoração,Sudeste,2,73.08,Sim,0.1,0.0
+PED-00645,2025-09-05,Casa e decoração,Sudeste,1,90.15,Sim,0.05,14.9
+PED-00646,2025-11-24,Livros,Nordeste,1,48.92,Não,0.0,9.9
+PED-00647,2025-01-07,Beleza,Centro-Oeste,1,72.57,Sim,0.05,14.9
+PED-00648,2025-05-17,Moda,Sudeste,2,139.04,Não,0.0,14.9
+PED-00649,2025-07-19,Moda,Sudeste,1,53.07,Não,0.0,0.0
+PED-00650,2025-03-28,Moda,Nordeste,1,137.82,Não,0.0,0.0
+PED-00651,2025-07-10,Livros,Centro-Oeste,1,78.59,Sim,0.1,0.0
+PED-00652,2025-02-28,Moda,Centro-Oeste,2,102.26,Não,0.0,0.0
+PED-00653,2025-09-26,Casa e decoração,Sudeste,1,137.49,Não,0.0,0.0
+PED-00654,2025-03-09,Livros,Nordeste,1,59.53,Não,0.0,14.9
+PED-00655,2025-08-19,Eletrônicos,Centro-Oeste,1,449.52,Não,0.0,0.0
+PED-00656,2025-03-05,Livros,Sudeste,1,48.52,Não,0.0,19.9
+PED-00657,2025-05-25,Beleza,Nordeste,1,62.31,Não,0.0,19.9
+PED-00658,2025-12-03,Moda,Nordeste,2,109.01,Não,0.0,24.9
+PED-00659,2025-04-29,Eletrônicos,Sudeste,1,382.15,Não,0.0,14.9
+PED-00660,2025-03-22,Beleza,Sudeste,1,84.3,Não,0.0,19.9
+PED-00661,2025-06-23,Eletrônicos,Nordeste,1,280.93,Não,0.0,0.0
+PED-00662,2025-11-28,Eletrônicos,Centro-Oeste,2,246.2,Não,0.0,0.0
+PED-00663,2025-12-02,Casa e decoração,Sudeste,1,248.44,Não,0.0,24.9
+PED-00664,2025-12-30,Moda,Sudeste,2,131.85,Não,0.0,19.9
+PED-00665,2025-09-30,Beleza,Sul,1,93.18,Não,0.0,19.9
+PED-00666,2025-10-16,Eletrônicos,Sudeste,1,702.92,Sim,0.05,19.9
+PED-00667,2025-08-07,Moda,Sudeste,1,73.36,Não,0.0,9.9
+PED-00668,2025-08-11,Livros,Sudeste,1,36.31,Não,0.0,0.0
+PED-00669,2025-07-05,Beleza,Sul,1,77.35,Não,0.0,14.9
+PED-00670,2025-12-27,Moda,Centro-Oeste,2,176.17,Sim,0.1,0.0
+PED-00671,2025-12-02,Moda,Sudeste,1,82.36,Não,0.0,0.0
+PED-00672,2025-08-17,Moda,Sudeste,1,48.92,Não,0.0,0.0
+PED-00673,2025-08-09,Moda,Sudeste,1,49.82,Não,0.0,19.9
+PED-00674,2025-08-15,Eletrônicos,Sudeste,4,160.54,Não,0.0,0.0
+PED-00675,2025-01-19,Livros,Sudeste,1,58.59,Sim,0.1,14.9
+PED-00676,2025-01-21,Casa e decoração,Sudeste,1,232.31,Sim,0.1,14.9
+PED-00677,2025-01-16,Moda,Sul,3,119.33,Não,0.0,9.9
+PED-00678,2025-01-18,Livros,Sudeste,1,42.04,Não,0.0,19.9
+PED-00679,2025-09-17,Casa e decoração,Sul,3,132.64,Sim,0.1,0.0
+PED-00680,2025-10-11,Casa e decoração,Sul,2,74.27,Sim,0.05,14.9
+PED-00681,2025-07-12,Casa e decoração,Sudeste,2,44.18,Não,0.0,0.0
+PED-00682,2025-04-02,Moda,Sudeste,1,293.1,Não,0.0,9.9
+PED-00683,2025-06-30,Beleza,Sul,1,69.39,Não,0.0,0.0
+PED-00684,2025-08-17,Eletrônicos,Norte,1,358.12,Sim,0.05,14.9
+PED-00685,2025-06-12,Livros,Sudeste,1,62.31,Sim,0.05,14.9
+PED-00686,2025-11-06,Casa e decoração,Sudeste,1,55.66,Sim,0.15,9.9
+PED-00687,2025-08-21,Eletrônicos,Norte,1,527.78,Não,0.0,9.9
+PED-00688,2025-05-17,Moda,Sudeste,2,102.89,Não,0.0,14.9
+PED-00689,2025-07-05,Beleza,Sul,1,134.73,Sim,0.1,19.9
+PED-00690,2025-03-31,Livros,Nordeste,1,23.95,Não,0.0,9.9
+PED-00691,2025-05-10,Casa e decoração,Sudeste,1,202.4,Sim,0.05,19.9
+PED-00692,2025-07-26,Casa e decoração,Sul,1,51.05,Sim,0.1,0.0
+PED-00693,2025-10-24,Moda,Nordeste,1,63.32,Sim,0.1,24.9
+PED-00694,2025-12-23,Casa e decoração,Sudeste,2,121.34,Não,0.0,9.9
+PED-00695,2025-08-30,Eletrônicos,Sul,1,361.55,Não,0.0,9.9
+PED-00696,2025-12-27,Moda,Sul,1,109.53,Não,0.0,19.9
+PED-00697,2025-12-14,Beleza,Centro-Oeste,1,61.45,Sim,0.1,0.0
+PED-00698,2025-03-20,Casa e decoração,Centro-Oeste,2,108.42,Sim,0.05,9.9
+PED-00699,2025-05-18,Moda,Sul,3,81.91,Não,0.0,24.9
+PED-00700,2025-10-30,Eletrônicos,Nordeste,1,282.18,Sim,0.1,14.9
+PED-00701,2025-01-16,Moda,Nordeste,1,134.14,Sim,0.1,0.0
+PED-00702,2025-07-18,Casa e decoração,Sudeste,2,105.74,Não,0.0,14.9
+PED-00703,2025-03-28,Beleza,Sudeste,1,111.61,Não,0.0,0.0
+PED-00704,2025-07-01,Casa e decoração,Centro-Oeste,1,153.26,Sim,0.15,0.0
+PED-00705,2025-02-10,Livros,Sudeste,2,30.14,Não,0.0,19.9
+PED-00706,2025-07-19,Casa e decoração,Sudeste,1,68.65,Não,0.0,9.9
+PED-00707,2025-02-15,Moda,Sul,1,147.87,Não,0.0,9.9
+PED-00708,2025-12-22,Moda,Sudeste,3,102.92,Não,0.0,0.0
+PED-00709,2025-06-30,Moda,Sudeste,1,66.69,Não,0.0,0.0
+PED-00710,2025-10-12,Casa e decoração,Sul,1,208.14,Não,0.0,0.0
+PED-00711,2025-04-10,Moda,Sul,1,109.94,Não,0.0,19.9
+PED-00712,2025-08-13,Casa e decoração,Nordeste,2,206.08,Sim,0.05,19.9
+PED-00713,2025-12-18,Moda,Sudeste,1,73.87,Não,0.0,0.0
+PED-00714,2025-12-18,Eletrônicos,Nordeste,1,315.24,Não,0.0,9.9
+PED-00715,2025-03-07,Livros,Sudeste,1,73.49,Não,0.0,19.9
+PED-00716,2025-07-17,Moda,Sudeste,1,119.62,Não,0.0,19.9
+PED-00717,2025-07-09,Moda,Norte,1,70.06,Não,0.0,0.0
+PED-00718,2025-11-17,Moda,Sul,1,64.97,Não,0.0,0.0
+PED-00719,2025-11-27,Beleza,Sul,1,50.36,Sim,0.1,14.9
+PED-00720,2025-09-16,Casa e decoração,Sudeste,2,114.32,Não,0.0,0.0
+PED-00721,2025-03-08,,Centro-Oeste,1,94.53,Não,0.0,19.9
+PED-00722,2025-01-06,Beleza,Sul,2,89.97,Não,0.0,0.0
+PED-00723,2025-12-05,Livros,Sul,1,83.88,Não,0.0,14.9
+PED-00724,2025-09-08,Casa e decoração,Sudeste,1,73.99,Não,0.0,24.9
+PED-00725,2025-10-09,Casa e decoração,Sudeste,1,160.74,Sim,0.15,19.9
+PED-00726,2025-09-29,Beleza,Nordeste,1,35.57,Sim,0.15,0.0
+PED-00727,2025-10-10,Casa e decoração,Nordeste,2,119.96,Sim,0.1,14.9
+PED-00728,2025-05-09,Beleza,Sul,1,85.51,Não,0.0,14.9
+PED-00729,2025-10-25,Livros,Sudeste,1,33.97,Não,0.0,0.0
+PED-00730,2025-08-28,Casa e decoração,Sudeste,1,74.97,Não,0.0,0.0
+PED-00731,2025-02-22,Eletrônicos,Sul,2,431.71,Não,0.0,9.9
+PED-00732,2025-08-18,Eletrônicos,Nordeste,1,637.9,Não,0.0,0.0
+PED-00733,2025-09-07,Beleza,Sudeste,3,84.45,Sim,0.15,19.9
+PED-00734,2025-12-06,Moda,Centro-Oeste,1,65.21,Não,0.0,19.9
+PED-00735,2025-02-08,Casa e decoração,Sudeste,1,123.94,Não,0.0,0.0
+PED-00736,2025-05-28,Beleza,Sudeste,1,43.71,Sim,0.05,0.0
+PED-00737,2025-05-11,Eletrônicos,Sudeste,2,376.94,Não,0.0,24.9
+PED-00738,2025-04-06,Livros,Nordeste,1,34.35,Não,0.0,0.0
+PED-00739,2025-03-13,Casa e decoração,Norte,1,177.35,Não,0.0,19.9
+PED-00740,2025-11-12,Beleza,Sul,1,77.87,Não,0.0,0.0
+PED-00741,2025-05-10,,Sul,2,60.41,Não,0.0,9.9
+PED-00742,2025-06-22,Moda,Sul,1,68.38,Não,0.0,0.0
+PED-00743,2025-02-09,Casa e decoração,Nordeste,1,73.31,Sim,0.1,0.0
+PED-00744,2025-02-05,Moda,Centro-Oeste,1,145.23,Não,0.0,0.0
+PED-00745,2025-09-16,Beleza,Norte,1,55.27,Não,0.0,0.0
+PED-00746,2025-03-01,Beleza,Sudeste,2,61.03,Não,0.0,14.9
+PED-00747,2025-03-03,Beleza,Centro-Oeste,1,95.94,Sim,0.05,0.0
+PED-00748,2025-08-03,Livros,Centro-Oeste,1,31.11,Não,0.0,0.0
+PED-00749,2025-06-03,Eletrônicos,Sudeste,1,259.05,Não,0.0,0.0
+PED-00750,2025-11-06,,Sul,1,240.12,Não,0.0,0.0
+PED-00751,2025-08-02,Moda,Nordeste,1,107.84,Sim,0.05,19.9
+PED-00752,2025-06-12,Moda,Sul,1,81.96,Não,0.0,0.0
+PED-00753,2025-09-07,Casa e decoração,Sul,1,119.1,Não,0.0,19.9
+PED-00754,2025-11-25,Casa e decoração,Sul,2,52.96,Não,0.0,0.0
+PED-00755,2025-09-03,Beleza,Norte,1,84.46,Sim,0.1,0.0
+PED-00756,2025-02-02,Moda,Sudeste,1,184.0,Não,0.0,19.9
+PED-00757,2025-04-16,Eletrônicos,Sudeste,1,150.02,Não,0.0,0.0
+PED-00758,2025-04-26,Beleza,Sudeste,1,37.62,Sim,0.1,24.9
+PED-00759,2025-08-06,Moda,Sudeste,1,56.56,Não,0.0,14.9
+PED-00760,2025-05-26,Beleza,Sul,1,59.86,Sim,0.15,19.9
+PED-00761,2025-05-06,Moda,Sudeste,2,129.11,Sim,0.1,0.0
+PED-00762,2025-01-04,Beleza,Nordeste,1,72.72,Não,0.0,14.9
+PED-00763,2025-03-18,Beleza,Centro-Oeste,1,189.26,Não,0.0,0.0
+PED-00764,2025-11-11,Eletrônicos,Nordeste,1,295.63,Não,0.0,19.9
+PED-00765,2025-03-31,Casa e decoração,Centro-Oeste,2,76.09,Não,0.0,9.9
+PED-00766,2025-12-04,Moda,Sul,1,235.6,Sim,0.1,14.9
+PED-00767,2025-10-05,,Sudeste,1,232.53,Não,0.0,14.9
+PED-00768,2025-09-24,Eletrônicos,Sudeste,1,259.12,Sim,0.1,19.9
+PED-00769,2025-03-28,Casa e decoração,Nordeste,3,107.81,Não,0.0,0.0
+PED-00770,2025-03-06,Casa e decoração,Sul,1,121.85,Sim,0.15,14.9
+PED-00771,2025-11-19,Casa e decoração,Sudeste,2,187.24,Sim,0.05,24.9
+PED-00772,2025-10-03,Casa e decoração,Sudeste,1,66.54,Não,0.0,19.9
+PED-00773,2025-11-21,Beleza,Sul,1,53.18,Não,0.0,14.9
+PED-00774,2025-03-08,Eletrônicos,Sul,1,130.26,Sim,0.05,0.0
+PED-00775,2025-09-07,Livros,Norte,1,72.47,Não,0.0,24.9
+PED-00776,2025-11-16,Casa e decoração,Nordeste,1,160.07,Sim,0.1,0.0
+PED-00777,2025-08-30,Livros,Sul,1,30.01,Não,0.0,14.9
+PED-00778,2025-10-11,Livros,Sul,2,35.78,Não,0.0,9.9
+PED-00779,2025-06-08,Moda,Sudeste,2,71.58,Sim,0.05,0.0
+PED-00780,2025-06-18,Casa e decoração,Nordeste,2,94.61,Sim,0.1,24.9
+PED-00781,2025-06-26,Moda,Nordeste,1,99.4,Não,0.0,0.0
+PED-00782,2025-07-29,Beleza,Norte,3,79.46,Sim,0.1,0.0
+PED-00783,2025-11-09,Eletrônicos,Nordeste,3,395.7,Sim,0.2,14.9
+PED-00784,2025-12-14,Beleza,Nordeste,1,92.04,Sim,0.15,0.0
+PED-00785,2025-08-11,Eletrônicos,Sul,1,489.14,Sim,0.1,9.9
+PED-00786,2025-11-06,Beleza,Centro-Oeste,1,107.68,Não,0.0,24.9
+PED-00787,2025-09-14,Casa e decoração,Sudeste,1,119.41,Sim,0.1,14.9
+PED-00788,2025-11-13,Eletrônicos,Sudeste,1,167.59,Não,0.0,9.9
+PED-00789,2025-08-24,Moda,Nordeste,1,93.81,Não,0.0,24.9
+PED-00790,2025-09-20,Eletrônicos,Nordeste,2,265.34,Sim,0.1,0.0
+PED-00791,2025-02-07,Casa e decoração,Norte,1,229.13,Sim,0.05,9.9
+PED-00792,2025-05-28,Eletrônicos,Sudeste,2,360.24,Não,0.0,19.9
+PED-00793,2025-11-25,Moda,Sudeste,1,83.1,Não,0.0,19.9
+PED-00794,2025-09-19,Eletrônicos,Sudeste,1,421.79,Não,0.0,0.0
+PED-00795,2025-05-18,Moda,Centro-Oeste,1,59.37,Sim,0.05,24.9
+PED-00796,2025-01-03,Casa e decoração,Centro-Oeste,1,143.18,Não,0.0,19.9
+PED-00797,2025-03-14,Beleza,Sul,2,168.87,Não,0.0,19.9
+PED-00798,2025-09-12,Eletrônicos,Centro-Oeste,1,313.47,Não,0.0,0.0
+PED-00799,2025-09-13,Eletrônicos,Nordeste,1,175.26,Sim,0.15,19.9
+PED-00800,2025-10-11,Casa e decoração,Sudeste,2,93.16,Sim,0.1,0.0
+PED-00801,2025-11-12,Livros,Sul,1,61.25,Não,0.0,0.0
+PED-00802,2025-05-27,Livros,Sul,1,29.39,Não,0.0,0.0
+PED-00803,2025-04-28,Beleza,Sul,1,103.56,Não,0.0,19.9
+PED-00804,2025-03-19,Casa e decoração,Norte,1,176.98,Não,0.0,9.9
+PED-00805,2025-09-01,,Sul,3,106.3,Não,0.0,14.9
+PED-00806,2025-10-09,Casa e decoração,Nordeste,1,130.6,Sim,0.15,19.9
+PED-00807,2025-05-01,Moda,Sudeste,1,41.18,Não,0.0,0.0
+PED-00808,2025-12-27,Beleza,Sul,2,44.58,Sim,0.1,14.9
+PED-00809,2025-11-01,Beleza,Nordeste,2,61.3,Não,0.0,14.9
+PED-00810,2025-11-20,Eletrônicos,Sudeste,1,384.56,Sim,0.15,24.9
+PED-00811,2025-07-04,Moda,Sul,1,182.66,Sim,0.05,24.9
+PED-00812,2025-11-16,Casa e decoração,Nordeste,1,325.25,Sim,0.1,24.9
+PED-00813,2025-02-28,Moda,Sul,2,66.95,Não,0.0,14.9
+PED-00814,2025-08-03,Livros,Nordeste,2,54.87,Não,0.0,0.0
+PED-00815,2025-09-23,Casa e decoração,Sudeste,1,85.64,Não,0.0,24.9
+PED-00816,2025-10-22,Casa e decoração,Sudeste,1,71.94,Não,0.0,0.0
+PED-00817,2025-10-24,Beleza,Sudeste,1,34.53,Sim,0.1,0.0
+PED-00818,2025-10-31,Casa e decoração,Nordeste,3,132.24,Não,0.0,19.9
+PED-00819,2025-10-03,Casa e decoração,Sudeste,2,134.9,Não,0.0,9.9
+PED-00820,2025-07-18,Beleza,Nordeste,3,93.07,Sim,0.15,19.9
+PED-00821,2025-07-13,Eletrônicos,Sudeste,1,226.86,Não,0.0,0.0
+PED-00822,2025-03-15,Livros,Nordeste,1,72.44,Não,0.0,9.9
+PED-00823,2025-07-07,Eletrônicos,Norte,1,152.64,Não,0.0,14.9
+PED-00824,2025-12-31,Moda,Sul,1,81.84,Não,0.0,14.9
+PED-00825,2025-11-10,Moda,Sudeste,1,64.84,Sim,0.1,0.0
+PED-00826,2025-08-23,Moda,Nordeste,1,46.02,Não,0.0,0.0
+PED-00827,2025-06-22,Livros,Nordeste,1,44.13,Não,0.0,0.0
+PED-00828,2025-01-06,Eletrônicos,Sudeste,1,187.41,Não,0.0,9.9
+PED-00829,2025-06-11,Moda,Sul,1,68.08,Não,0.0,14.9
+PED-00830,2025-03-28,Beleza,Sul,1,87.18,Sim,0.15,24.9
+PED-00831,2025-09-07,Casa e decoração,Nordeste,1,88.76,Não,0.0,14.9
+PED-00832,2025-01-13,Moda,Sudeste,1,97.91,Não,0.0,14.9
+PED-00833,2025-07-20,Livros,Norte,1,34.95,Sim,0.15,0.0
+PED-00834,2025-08-02,Beleza,Nordeste,2,75.04,Não,0.0,19.9
+PED-00835,2025-08-29,Beleza,Sudeste,2,135.24,Não,0.0,0.0
+PED-00836,2025-10-20,Beleza,Sudeste,1,54.39,Não,0.0,19.9
+PED-00837,2025-06-16,Livros,Nordeste,1,28.65,Não,0.0,19.9
+PED-00838,2025-09-07,Beleza,Sul,1,140.58,Não,0.0,9.9
+PED-00839,2025-09-16,Livros,Sudeste,1,79.81,Não,0.0,19.9
+PED-00840,2025-07-09,Casa e decoração,Sul,3,209.98,Sim,0.05,14.9
+PED-00841,2025-10-15,Moda,Sudeste,3,194.02,Sim,0.15,14.9
+PED-00842,2025-01-03,Moda,Sudeste,1,65.07,Sim,0.15,24.9
+PED-00843,2025-06-30,Casa e decoração,Sul,1,271.19,Sim,0.15,24.9
+PED-00844,2025-11-30,Eletrônicos,Sul,1,487.29,Sim,0.15,19.9
+PED-00845,2025-06-29,Beleza,Sudeste,2,90.08,Não,0.0,9.9
+PED-00846,2025-05-09,Casa e decoração,Sudeste,1,110.64,Não,0.0,14.9
+PED-00847,2025-06-06,Beleza,Norte,2,86.47,Sim,0.1,0.0
+PED-00848,2025-02-25,Moda,Sul,1,91.87,Sim,0.1,0.0
+PED-00849,2025-03-10,Livros,Sudeste,1,36.11,Sim,0.15,19.9
+PED-00850,2025-01-26,Beleza,Nordeste,2,101.93,Sim,0.15,24.9
+PED-00851,2025-08-21,Moda,Sudeste,1,76.12,Não,0.0,19.9
+PED-00852,2025-12-13,Beleza,Nordeste,1,105.8,Não,0.0,0.0
+PED-00853,2025-11-07,Casa e decoração,Nordeste,1,75.91,Sim,0.1,19.9
+PED-00854,2025-07-12,Beleza,Sudeste,1,122.01,Sim,0.15,0.0
+PED-00855,2025-08-01,Moda,Nordeste,1,115.75,Sim,0.2,9.9
+PED-00856,2025-01-11,Moda,Nordeste,1,121.25,Não,0.0,0.0
+PED-00857,2025-06-21,Eletrônicos,Centro-Oeste,2,121.12,Não,0.0,19.9
+PED-00858,2025-03-12,Casa e decoração,Norte,1,467.7,Não,0.0,14.9
+PED-00859,2025-03-28,Beleza,Nordeste,2,24.68,Sim,0.15,0.0
+PED-00860,2025-02-05,Moda,Sudeste,1,68.79,Sim,0.1,24.9
+PED-00861,2025-12-01,Eletrônicos,Sudeste,2,500.09,Não,0.0,19.9
+PED-00862,2025-02-25,Eletrônicos,Sudeste,2,323.81,Não,0.0,24.9
+PED-00863,2025-10-18,Casa e decoração,Sudeste,1,111.78,Não,0.0,14.9
+PED-00864,2025-12-10,Livros,Norte,1,104.1,Não,0.0,9.9
+PED-00865,2025-01-28,Casa e decoração,Centro-Oeste,1,203.84,Não,0.0,19.9
+PED-00866,2025-11-16,Eletrônicos,Nordeste,1,184.82,Não,0.0,9.9
+PED-00867,2025-12-28,Eletrônicos,Sudeste,2,468.32,Sim,0.15,19.9
+PED-00868,2025-08-21,Moda,Sudeste,3,228.75,Não,0.0,14.9
+PED-00869,2025-06-05,Beleza,Sudeste,1,135.44,Não,0.0,0.0
+PED-00870,2025-09-08,Eletrônicos,Nordeste,2,259.06,Sim,0.05,0.0
+PED-00871,2025-01-02,Livros,Sudeste,1,67.67,Sim,0.05,9.9
+PED-00872,2025-12-03,Casa e decoração,Centro-Oeste,1,72.24,Não,0.0,14.9
+PED-00873,2025-04-19,Moda,Sul,1,79.81,Não,0.0,0.0
+PED-00874,2025-04-02,Livros,Sudeste,2,32.44,Não,0.0,19.9
+PED-00875,2025-01-31,Casa e decoração,Sudeste,1,251.27,Não,0.0,0.0
+PED-00876,2025-03-23,Moda,Sul,2,114.72,Sim,0.1,14.9
+PED-00877,2025-04-21,Casa e decoração,Sul,1,89.07,Não,0.0,0.0
+PED-00878,2025-06-20,Eletrônicos,Sudeste,1,149.98,Não,0.0,0.0
+PED-00879,2025-10-03,Casa e decoração,Sul,2,171.15,Sim,0.05,0.0
+PED-00880,2025-02-21,Beleza,Sul,1,68.22,Não,0.0,0.0
+PED-00881,2025-07-19,Eletrônicos,Nordeste,2,228.91,Não,0.0,9.9
+PED-00882,2025-12-06,Moda,Nordeste,1,149.01,Não,0.0,14.9
+PED-00883,2025-11-27,Livros,Centro-Oeste,1,84.39,Não,0.0,0.0
+PED-00884,2025-03-02,Livros,Centro-Oeste,1,98.46,Não,0.0,0.0
+PED-00885,2025-12-15,Moda,Sudeste,1,94.59,Não,0.0,0.0
+PED-00886,2025-08-05,Moda,Sul,1,162.09,Não,0.0,14.9
+PED-00887,2025-05-25,Casa e decoração,Sul,2,67.41,Sim,0.05,19.9
+PED-00888,2025-08-24,Casa e decoração,Nordeste,2,73.3,Sim,0.05,9.9
+PED-00889,2025-11-26,Moda,Sudeste,3,42.36,Não,0.0,19.9
+PED-00890,2025-05-31,Casa e decoração,Sul,1,237.42,Não,0.0,14.9
+PED-00891,2025-09-22,Beleza,Sudeste,1,48.55,Sim,0.05,19.9
+PED-00892,2025-02-19,Beleza,Nordeste,1,80.13,Não,0.0,0.0
+PED-00893,2025-12-16,Beleza,Sul,1,60.31,Não,0.0,14.9
+PED-00894,2025-02-24,Livros,Sudeste,1,114.58,Não,0.0,0.0
+PED-00895,2025-09-13,Beleza,Sudeste,1,49.23,Sim,0.1,0.0
+PED-00896,2025-01-25,Moda,Norte,2,90.22,Sim,0.1,14.9
+PED-00897,2025-05-28,Beleza,Sul,1,110.06,Não,0.0,19.9
+PED-00898,2025-06-04,Moda,Sul,1,83.5,Não,0.0,19.9
+PED-00899,2025-08-17,Moda,Norte,2,186.16,Não,0.0,14.9
+PED-00900,2025-07-30,Moda,Sul,1,96.91,Não,0.0,0.0
+PED-00901,2025-11-28,Livros,Centro-Oeste,1,49.49,Não,0.0,0.0
+PED-00902,2025-12-18,Moda,Nordeste,1,49.19,Não,0.0,0.0
+PED-00903,2025-08-24,Moda,Sul,1,142.86,Sim,0.1,14.9
+PED-00904,2025-09-20,Beleza,Centro-Oeste,2,77.67,Não,0.0,9.9
+PED-00905,2025-12-19,Eletrônicos,Sul,1,403.58,Sim,0.05,19.9
+PED-00906,2025-01-17,Casa e decoração,Sul,1,-1.0,Não,0.0,14.9
+PED-00907,2025-01-24,Casa e decoração,Nordeste,1,266.7,Sim,0.2,0.0
+PED-00908,2025-05-13,Casa e decoração,Norte,2,94.05,Não,0.0,19.9
+PED-00909,2025-01-03,Moda,Sudeste,1,109.83,Não,0.0,0.0
+PED-00910,2025-03-06,Beleza,Sudeste,1,190.61,Sim,0.1,9.9
+PED-00911,2025-06-21,Moda,Sudeste,1,111.65,Não,0.0,0.0
+PED-00912,2025-07-18,Moda,Nordeste,1,92.93,Sim,0.1,0.0
+PED-00913,2025-06-27,Moda,Sudeste,1,117.32,Não,0.0,0.0
+PED-00914,2025-01-25,Moda,Sudeste,4,175.75,Não,0.0,0.0
+PED-00915,2025-05-27,Casa e decoração,Norte,2,120.85,Não,0.0,9.9
+PED-00916,2025-06-21,Casa e decoração,Centro-Oeste,1,140.06,Não,0.0,14.9
+PED-00917,2025-06-08,Casa e decoração,Sudeste,1,150.19,Não,0.0,24.9
+PED-00918,2025-01-04,Beleza,Sudeste,1,119.97,Não,0.0,19.9
+PED-00919,2025-10-11,Moda,Nordeste,1,120.67,Não,0.0,0.0
+PED-00920,2025-03-15,Casa e decoração,Sul,1,271.1,Sim,0.15,0.0
+PED-00921,2025-11-29,Casa e decoração,Nordeste,1,137.31,Não,0.0,24.9
+PED-00922,2025-11-07,Livros,Nordeste,2,41.66,Não,0.0,0.0
+PED-00923,2025-04-25,Moda,Nordeste,1,203.47,Não,0.0,0.0
+PED-00924,2025-05-23,Casa e decoração,Sudeste,1,194.5,Sim,0.15,14.9
+PED-00925,2025-08-01,Moda,Nordeste,1,155.4,Não,0.0,19.9
+PED-00926,2025-08-30,Moda,Nordeste,2,130.1,Não,0.0,24.9
+PED-00927,2025-09-20,Eletrônicos,Sudeste,1,412.86,Não,0.0,19.9
+PED-00928,2025-05-09,Livros,Centro-Oeste,2,74.09,Não,0.0,19.9
+PED-00929,2025-12-07,Beleza,Nordeste,1,80.95,Sim,0.15,0.0
+PED-00930,2025-05-07,Casa e decoração,Sul,1,91.34,Sim,0.1,14.9
+PED-00931,2025-03-23,Livros,Norte,1,55.69,Não,0.0,14.9
+PED-00932,2025-06-06,Livros,Nordeste,1,33.59,Não,0.0,14.9
+PED-00933,2025-09-02,Eletrônicos,Centro-Oeste,3,414.11,Sim,0.1,19.9
+PED-00934,2025-02-18,Moda,Sudeste,1,100.87,Não,0.0,0.0
+PED-00935,2025-11-29,Beleza,Sudeste,1,57.31,Não,0.0,0.0
+PED-00936,2025-10-12,Casa e decoração,Sudeste,2,132.42,Sim,0.05,14.9
+PED-00937,2025-04-09,Beleza,Norte,2,69.48,Não,0.0,0.0
+PED-00938,2025-11-25,Casa e decoração,Nordeste,3,126.94,Não,0.0,24.9
+PED-00939,2025-11-15,Casa e decoração,Sudeste,1,163.36,Não,0.0,9.9
+PED-00940,2025-12-08,Moda,Nordeste,1,136.23,Não,0.0,19.9
+PED-00941,2025-05-16,Eletrônicos,Sudeste,1,299.7,Não,0.0,0.0
+PED-00942,2025-04-08,Eletrônicos,Centro-Oeste,1,596.23,Sim,0.1,0.0
+PED-00943,2025-07-08,Moda,Centro-Oeste,2,89.12,Não,0.0,0.0
+PED-00944,2025-09-26,Moda,Sudeste,1,160.7,Não,0.0,14.9
+PED-00945,2025-01-08,Casa e decoração,Sudeste,1,136.37,Não,0.0,14.9
+PED-00946,2025-10-21,Casa e decoração,Nordeste,1,208.37,Não,0.0,14.9
+PED-00947,2025-05-06,Casa e decoração,Sudeste,1,70.87,Não,0.0,14.9
+PED-00948,2025-11-19,Eletrônicos,Nordeste,1,209.61,Sim,0.15,0.0
+PED-00949,2025-03-31,Beleza,Norte,1,66.23,Não,0.0,0.0
+PED-00950,2025-01-06,Moda,Sul,1,70.92,Não,0.0,0.0
+PED-00951,2025-11-14,Moda,Sudeste,1,77.09,Não,0.0,0.0
+PED-00952,2025-05-30,Livros,Sudeste,1,29.71,Sim,0.1,0.0
+PED-00953,2025-07-23,,Sudeste,1,55.44,Não,0.0,14.9
+PED-00954,2025-12-19,Casa e decoração,Sudeste,1,108.12,Não,0.0,0.0
+PED-00955,2025-12-18,Casa e decoração,Sul,1,173.75,Não,0.0,14.9
+PED-00956,2025-12-09,Casa e decoração,Sudeste,1,94.37,Não,0.0,0.0
+PED-00957,2025-01-19,Eletrônicos,Centro-Oeste,2,220.2,Sim,0.1,14.9
+PED-00958,2025-07-02,Casa e decoração,Nordeste,1,193.4,Não,0.0,14.9
+PED-00959,2025-09-14,Eletrônicos,Norte,1,315.06,Sim,0.05,24.9
+PED-00960,2025-12-30,Eletrônicos,Nordeste,1,284.76,Não,0.0,24.9
+PED-00961,2025-04-09,Casa e decoração,Sudeste,2,137.48,Sim,0.05,14.9
+PED-00962,2025-08-16,Eletrônicos,Sudeste,1,249.51,Sim,0.1,9.9
+PED-00963,2025-06-25,Moda,Sul,1,55.51,Não,0.0,19.9
+PED-00964,2025-11-20,Eletrônicos,Sudeste,3,287.31,Não,0.0,19.9
+PED-00965,2025-03-01,Casa e decoração,Sul,1,139.66,Sim,0.15,19.9
+PED-00966,2025-09-02,Livros,Sul,2,64.3,Sim,0.2,9.9
+PED-00967,2025-09-08,Livros,Sudeste,1,42.03,Não,0.0,19.9
+PED-00968,2025-05-15,Eletrônicos,Sudeste,1,216.21,Sim,0.1,24.9
+PED-00969,2025-11-13,Moda,Norte,1,100.48,Não,0.0,9.9
+PED-00970,2025-08-13,Livros,Nordeste,1,22.74,Não,0.0,24.9
+PED-00971,2025-01-13,Casa e decoração,Sudeste,2,61.64,Sim,0.1,14.9
+PED-00972,2025-11-15,Moda,Sudeste,1,164.69,Sim,0.15,9.9
+PED-00973,2025-06-17,Casa e decoração,Nordeste,1,100.4,Não,0.0,14.9
+PED-00974,2025-12-19,Eletrônicos,Sul,1,662.47,Não,0.0,14.9
+PED-00975,2025-08-03,,Nordeste,1,63.76,Sim,0.1,19.9
+PED-00976,2025-05-03,Casa e decoração,Sul,1,85.08,Não,0.0,14.9
+PED-00977,2025-05-02,Eletrônicos,Sudeste,1,158.35,Sim,0.1,9.9
+PED-00978,2025-12-06,Moda,Norte,1,184.62,Não,0.0,9.9
+PED-00979,2025-11-21,Moda,Nordeste,1,210.47,Não,0.0,9.9
+PED-00980,2025-03-24,Eletrônicos,Centro-Oeste,1,528.77,Sim,0.1,14.9
+PED-00981,2025-12-30,Casa e decoração,Sudeste,2,119.31,Não,0.0,14.9
+PED-00982,2025-02-24,Moda,Sudeste,1,106.4,Não,0.0,19.9
+PED-00983,2025-09-27,Eletrônicos,Sudeste,2,928.66,Não,0.0,24.9
+PED-00984,2025-07-09,Casa e decoração,Nordeste,4,100.47,Sim,0.2,0.0
+PED-00985,2025-01-03,Eletrônicos,Sudeste,2,214.85,Não,0.0,0.0
+PED-00986,2025-10-13,Beleza,Nordeste,3,69.47,Não,0.0,19.9
+PED-00987,2025-10-19,Livros,Sul,1,40.47,Não,0.0,14.9
+PED-00988,2025-01-02,Moda,Sul,1,90.84,Não,0.0,9.9
+PED-00989,2025-12-02,Eletrônicos,Sudeste,2,242.19,Não,0.0,19.9
+PED-00990,2025-12-13,Eletrônicos,Sudeste,1,398.35,Não,0.0,19.9
+PED-00991,2025-03-01,Eletrônicos,Sudeste,1,550.05,Sim,0.1,14.9
+PED-00992,2025-08-19,Moda,Norte,2,83.25,Não,0.0,9.9
+PED-00993,2025-04-14,Livros,Sul,2,49.96,Sim,0.05,14.9
+PED-00994,2025-07-31,Livros,Nordeste,1,47.31,Não,0.0,9.9
+PED-00995,2025-09-07,Casa e decoração,Norte,1,199.3,Sim,0.1,0.0
+PED-00996,2025-11-29,Beleza,Sudeste,1,40.6,Sim,0.1,9.9
+PED-00997,2025-11-23,Moda,Norte,1,134.75,Sim,0.15,9.9
+PED-00998,2025-10-12,Casa e decoração,Norte,1,215.04,Não,0.0,24.9
+PED-00999,2025-04-27,Casa e decoração,Centro-Oeste,1,62.65,Sim,0.1,14.9
+PED-01000,2025-12-19,Eletrônicos,Sudeste,1,109.34,Não,0.0,14.9
+PED-01001,2025-01-13,Moda,Sudeste,1,80.89,Não,0.0,24.9
+PED-01002,2025-07-12,Casa e decoração,Sudeste,1,128.68,Sim,0.15,24.9
+PED-01003,2025-05-24,Moda,Sudeste,2,109.96,Sim,0.15,19.9
+PED-01004,2025-12-17,Beleza,Nordeste,2,-1.0,Sim,0.1,9.9
+PED-01005,2025-10-13,Eletrônicos,Norte,1,470.8,Sim,0.05,0.0
+PED-01006,2025-05-31,Casa e decoração,Sul,1,83.97,Sim,0.2,14.9
+PED-01007,2025-01-19,Casa e decoração,Sudeste,1,91.28,Sim,0.1,19.9
+PED-01008,2025-08-30,Moda,Sul,1,81.3,Não,0.0,0.0
+PED-01009,2025-06-23,Livros,Nordeste,1,82.47,Não,0.0,0.0
+PED-01010,2025-06-29,Casa e decoração,Sudeste,3,186.6,Não,0.0,9.9
+PED-01011,2025-03-08,,Norte,1,69.97,Sim,0.15,19.9
+PED-01012,2025-08-27,Livros,Centro-Oeste,1,83.83,Sim,0.1,24.9
+PED-01013,2025-10-09,Eletrônicos,Norte,3,416.48,Sim,0.05,19.9
+PED-01014,2025-12-29,Moda,Sul,2,98.89,Sim,0.15,0.0
+PED-01015,2025-11-07,Moda,Centro-Oeste,1,95.65,Sim,0.15,0.0
+PED-01016,2025-03-28,Casa e decoração,Sul,1,30.51,Não,0.0,14.9
+PED-01017,2025-02-01,Eletrônicos,Sul,1,336.15,Sim,0.15,0.0
+PED-01018,2025-09-01,Casa e decoração,Sul,3,124.14,Não,0.0,19.9
+PED-01019,2025-01-08,Eletrônicos,Nordeste,1,383.16,Não,0.0,0.0
+PED-01020,2025-03-24,Beleza,Nordeste,1,36.51,Não,0.0,14.9
+PED-01021,2025-10-27,Beleza,Sudeste,1,97.89,Sim,0.15,14.9
+PED-01022,2025-12-12,Beleza,Sudeste,1,48.73,Não,0.0,14.9
+PED-01023,2025-01-19,Beleza,Sudeste,1,56.0,Não,0.0,0.0
+PED-01024,2025-07-19,Livros,Sudeste,1,38.9,Não,0.0,0.0
+PED-01025,2025-04-12,Eletrônicos,Nordeste,2,321.56,Não,0.0,0.0
+PED-01026,2025-03-02,Beleza,Sul,1,89.5,Não,0.0,14.9
+PED-01027,2025-02-03,Livros,Sul,1,34.5,Não,0.0,0.0
+PED-01028,2025-12-29,Casa e decoração,Sudeste,1,160.37,Sim,0.05,0.0
+PED-01029,2025-12-24,Eletrônicos,Sudeste,1,227.76,Sim,0.15,14.9
+PED-01030,2025-04-30,Livros,Nordeste,1,64.35,Sim,0.15,19.9
+PED-01031,2025-03-01,Moda,Nordeste,1,58.18,Não,0.0,19.9
+PED-01032,2025-08-15,Livros,Sudeste,1,48.71,Sim,0.1,24.9
+PED-01033,2025-08-02,Eletrônicos,Centro-Oeste,4,285.08,Sim,0.15,19.9
+PED-01034,2025-01-19,Casa e decoração,Sul,2,152.57,Sim,0.05,0.0
+PED-01035,2025-07-19,Moda,Sudeste,3,188.26,Não,0.0,0.0
+PED-01036,2025-08-29,Casa e decoração,Sudeste,1,66.28,Sim,0.15,14.9
+PED-01037,2025-12-19,Casa e decoração,Sudeste,1,89.9,Não,0.0,0.0
+PED-01038,2025-12-13,Moda,Nordeste,2,95.42,Não,0.0,19.9
+PED-01039,2025-08-17,Eletrônicos,Sudeste,1,153.89,Não,0.0,0.0
+PED-01040,2025-12-21,Eletrônicos,Nordeste,2,207.98,Sim,0.1,9.9
+PED-01041,2025-07-09,Eletrônicos,Sudeste,3,235.12,Sim,0.2,9.9
+PED-01042,2025-01-17,Moda,Sudeste,1,167.04,Não,0.0,0.0
+PED-01043,2025-10-21,Beleza,Norte,1,55.65,Sim,0.05,14.9
+PED-01044,2025-04-21,Casa e decoração,Sudeste,1,118.75,Não,0.0,0.0
+PED-01045,2025-05-17,Moda,Centro-Oeste,1,85.96,Sim,0.1,14.9
+PED-01046,2025-02-16,Eletrônicos,Nordeste,1,495.24,Sim,0.1,14.9
+PED-01047,2025-01-05,Beleza,Sul,1,62.29,Não,0.0,24.9
+PED-01048,2025-10-12,Casa e decoração,Nordeste,1,142.76,Não,0.0,19.9
+PED-01049,2025-07-21,Beleza,Sudeste,1,58.82,Não,0.0,14.9
+PED-01050,2025-12-06,Livros,Sudeste,1,42.6,Sim,0.05,14.9
+PED-01051,2025-09-24,Beleza,Nordeste,1,68.37,Não,0.0,0.0
+PED-01052,2025-01-15,Eletrônicos,Centro-Oeste,2,329.02,Não,0.0,0.0
+PED-01053,2025-09-27,Livros,Sul,1,107.9,Sim,0.05,19.9
+PED-01054,2025-05-02,Eletrônicos,Nordeste,1,462.32,Sim,0.05,0.0
+PED-01055,2025-09-10,Livros,Sul,1,37.61,Sim,0.1,24.9
+PED-01056,2025-01-26,Moda,Norte,2,259.9,Não,0.0,0.0
+PED-01057,2025-07-05,Livros,Sudeste,1,32.02,Não,0.0,14.9
+PED-01058,2025-11-10,Eletrônicos,Norte,1,139.73,Não,0.0,9.9
+PED-01059,2025-07-28,Casa e decoração,Sudeste,3,71.12,Sim,0.15,19.9
+PED-01060,2025-11-06,Casa e decoração,Sudeste,1,208.71,Não,0.0,14.9
+PED-01061,2025-07-23,Eletrônicos,Sul,1,451.03,Não,0.0,0.0
+PED-01062,2025-07-04,Casa e decoração,Nordeste,3,148.46,Não,0.0,0.0
+PED-01063,2025-05-03,Moda,Sudeste,2,108.21,Não,0.0,19.9
+PED-01064,2025-04-10,Moda,Centro-Oeste,1,77.8,Sim,0.15,14.9
+PED-01065,2025-02-05,Eletrônicos,Sudeste,2,296.53,Sim,0.1,14.9
+PED-01066,2025-06-22,Moda,Nordeste,2,53.39,Sim,0.15,0.0
+PED-01067,2025-12-25,,Centro-Oeste,1,154.92,Não,0.0,14.9
+PED-01068,2025-03-31,Eletrônicos,Sudeste,1,169.6,Não,0.0,0.0
+PED-01069,2025-02-16,Eletrônicos,Sudeste,2,201.79,Sim,0.2,14.9
+PED-01070,2025-07-03,Eletrônicos,Norte,1,365.1,Não,0.0,19.9
+PED-01071,2025-03-12,Casa e decoração,Norte,1,101.34,Sim,0.1,0.0
+PED-01072,2025-12-15,Eletrônicos,Nordeste,1,107.46,Não,0.0,14.9
+PED-01073,2025-08-08,Casa e decoração,Sudeste,1,92.35,Sim,0.05,0.0
+PED-01074,2025-07-05,Eletrônicos,Nordeste,1,319.46,Não,0.0,19.9
+PED-01075,2025-02-26,Eletrônicos,Sudeste,1,490.36,Sim,0.05,14.9
+PED-01076,2025-09-09,Moda,Sudeste,1,177.2,Sim,0.15,14.9
+PED-01077,2025-10-23,Moda,Sul,1,73.39,Não,0.0,0.0
+PED-01078,2025-06-09,Casa e decoração,Sul,2,112.01,Não,0.0,14.9
+PED-01079,2025-12-19,Beleza,Sudeste,1,38.43,Não,0.0,14.9
+PED-01080,2025-12-14,Beleza,Sudeste,1,103.28,Não,0.0,9.9
+PED-01081,2025-01-31,Moda,Sudeste,1,134.4,Não,0.0,0.0
+PED-01082,2025-12-03,Livros,Nordeste,3,60.47,Sim,0.2,14.9
+PED-01083,2025-10-14,Eletrônicos,Sul,1,337.71,Sim,0.05,9.9
+PED-01084,2025-10-18,Casa e decoração,Sudeste,1,316.15,Não,0.0,14.9
+PED-01085,2025-06-01,Moda,Nordeste,1,56.44,Sim,0.1,19.9
+PED-01086,2025-11-07,Livros,Nordeste,1,31.4,Não,0.0,19.9
+PED-01087,2025-12-28,Beleza,Nordeste,2,89.66,Sim,0.2,19.9
+PED-01088,2025-11-15,Moda,Sudeste,3,79.67,Não,0.0,19.9
+PED-01089,2025-08-03,Livros,Nordeste,3,58.73,Não,0.0,19.9
+PED-01090,2025-11-28,Moda,Sudeste,3,82.41,Não,0.0,14.9
+PED-01091,2025-04-26,Moda,Centro-Oeste,2,127.96,Não,0.0,14.9
+PED-01092,2025-05-24,Casa e decoração,Sudeste,1,105.59,Não,0.0,14.9
+PED-01093,2025-08-23,Casa e decoração,Nordeste,1,210.94,Não,0.0,14.9
+PED-01094,2025-12-13,Casa e decoração,Sul,2,94.84,Sim,0.15,0.0
+PED-01095,2025-05-03,Eletrônicos,Nordeste,1,191.07,Sim,0.1,0.0
+PED-01096,2025-01-15,Beleza,Nordeste,1,73.29,Não,0.0,9.9
+PED-01097,2025-08-01,Beleza,Sudeste,1,57.04,Não,0.0,19.9
+PED-01098,2025-06-07,Beleza,Nordeste,1,30.94,Não,0.0,0.0
+PED-01099,2025-04-14,Eletrônicos,Sul,3,478.92,Não,0.0,0.0
+PED-01100,2025-08-24,Eletrônicos,Sul,2,389.54,Sim,0.1,0.0
+PED-01101,2025-05-17,Casa e decoração,Centro-Oeste,2,85.96,Sim,0.05,19.9
+PED-01102,2025-05-08,Eletrônicos,Nordeste,1,270.75,Sim,0.05,0.0
+PED-01103,2025-11-22,Moda,Sudeste,1,96.66,Sim,0.1,14.9
+PED-01104,2025-12-06,Livros,Sul,2,24.85,Não,0.0,9.9
+PED-01105,2025-11-04,Casa e decoração,Sudeste,1,170.08,Sim,0.05,19.9
+PED-01106,2025-10-12,Beleza,Nordeste,2,77.83,Sim,0.15,9.9
+PED-01107,2025-05-09,Eletrônicos,Sudeste,2,276.73,Sim,0.2,0.0
+PED-01108,2025-06-28,Livros,Sul,1,44.7,Não,0.0,9.9
+PED-01109,2025-12-16,Casa e decoração,Sul,1,221.25,Não,0.0,0.0
+PED-01110,2025-03-05,Casa e decoração,Centro-Oeste,1,254.01,Sim,0.1,14.9
+PED-01111,2025-02-08,Eletrônicos,Nordeste,2,148.67,Sim,0.1,0.0
+PED-01112,2025-06-14,Casa e decoração,Nordeste,2,108.51,Não,0.0,19.9
+PED-01113,2025-07-07,Eletrônicos,Sudeste,2,133.72,Sim,0.15,0.0
+PED-01114,2025-03-15,Moda,Nordeste,1,181.29,Sim,0.1,19.9
+PED-01115,2025-02-02,Casa e decoração,Centro-Oeste,1,117.91,Não,0.0,0.0
+PED-01116,2025-07-10,Eletrônicos,Centro-Oeste,1,490.08,Não,0.0,0.0
+PED-01117,2025-07-05,Casa e decoração,Norte,1,119.44,Não,0.0,9.9
+PED-01118,2025-04-14,Casa e decoração,Nordeste,2,74.11,Não,0.0,0.0
+PED-01119,2025-05-03,Beleza,Sul,1,85.02,Não,0.0,14.9
+PED-01120,2025-12-20,Beleza,Sudeste,1,106.77,Sim,0.15,14.9
+PED-01121,2025-02-06,Eletrônicos,Sul,2,288.96,Sim,0.1,19.9
+PED-01122,2025-06-25,Beleza,Sudeste,2,46.43,Não,0.0,9.9
+PED-01123,2025-11-01,Casa e decoração,Sudeste,1,175.37,Não,0.0,9.9
+PED-01124,2025-01-26,Moda,Sul,1,81.22,Não,0.0,19.9
+PED-01125,2025-12-22,Livros,Sudeste,2,115.06,Sim,0.1,0.0
+PED-01126,2025-08-24,Livros,Sudeste,1,48.87,Não,0.0,14.9
+PED-01127,2025-06-05,Beleza,Centro-Oeste,3,84.33,Não,0.0,14.9
+PED-01128,2025-01-24,Casa e decoração,Nordeste,1,129.84,Sim,0.2,9.9
+PED-01129,2025-06-25,Eletrônicos,Nordeste,1,208.03,Não,0.0,24.9
+PED-01130,2025-09-29,Casa e decoração,Nordeste,1,128.86,Não,0.0,14.9
+PED-01131,2025-03-26,Livros,Sudeste,1,60.67,Não,0.0,19.9
+PED-01132,2025-03-19,Eletrônicos,Nordeste,1,283.84,Não,0.0,14.9
+PED-01133,2025-08-31,Casa e decoração,Sul,2,127.53,Não,0.0,19.9
+PED-01134,2025-04-20,Beleza,Sudeste,2,112.33,Sim,0.15,0.0
+PED-01135,2025-01-05,Livros,Centro-Oeste,1,68.62,Sim,0.05,14.9
+PED-01136,2025-03-13,Moda,Sudeste,1,59.32,Não,0.0,24.9
+PED-01137,2025-10-25,Casa e decoração,Sul,1,152.79,Sim,0.1,9.9
+PED-01138,2025-01-03,Eletrônicos,Nordeste,3,194.51,Não,0.0,0.0
+PED-01139,2025-12-04,Moda,Centro-Oeste,1,118.36,Sim,0.1,0.0
+PED-01140,2025-11-11,Moda,Sudeste,1,161.21,Não,0.0,9.9
+PED-01141,2025-08-31,Moda,Sudeste,2,67.72,Sim,0.2,19.9
+PED-01142,2025-09-05,Livros,Sul,1,34.75,Não,0.0,14.9
+PED-01143,2025-01-12,Beleza,Centro-Oeste,1,129.73,Sim,0.2,24.9
+PED-01144,2025-11-29,Moda,Norte,1,84.27,Não,0.0,24.9
+PED-01145,2025-07-06,Casa e decoração,Sudeste,1,156.57,Não,0.0,0.0
+PED-01146,2025-11-15,Moda,Sudeste,1,101.62,Sim,0.15,19.9
+PED-01147,2025-06-14,Beleza,Sudeste,1,96.25,Não,0.0,19.9
+PED-01148,2025-04-30,Beleza,Sudeste,1,59.74,Sim,0.05,24.9
+PED-01149,2025-12-08,Casa e decoração,Sudeste,1,122.09,Não,0.0,0.0
+PED-01150,2025-08-23,Moda,Sul,1,130.15,Não,0.0,0.0
+PED-01151,2025-02-09,Beleza,Nordeste,3,77.75,Não,0.0,0.0
+PED-01152,2025-10-20,Casa e decoração,Sudeste,2,173.61,Sim,0.05,14.9
+PED-01153,2025-05-02,Casa e decoração,Norte,1,176.92,Sim,0.15,0.0
+PED-01154,2025-04-21,Casa e decoração,Sudeste,1,86.47,Sim,0.15,14.9
+PED-01155,2025-04-14,Casa e decoração,Sudeste,2,541.58,Não,0.0,19.9
+PED-01156,2025-09-04,Beleza,Centro-Oeste,2,96.35,Sim,0.1,14.9
+PED-01157,2025-04-27,Livros,Sudeste,1,34.87,Sim,0.1,0.0
+PED-01158,2025-12-28,Eletrônicos,Sudeste,1,166.43,Sim,0.05,0.0
+PED-01159,2025-03-05,Moda,Nordeste,1,197.01,Não,0.0,0.0
+PED-01160,2025-03-29,Livros,Sudeste,2,70.15,Não,0.0,19.9
+PED-01161,2025-01-11,Casa e decoração,Nordeste,3,136.32,Sim,0.05,14.9
+PED-01162,2025-09-19,Casa e decoração,Sudeste,1,226.46,Não,0.0,14.9
+PED-01163,2025-08-02,Eletrônicos,Nordeste,1,401.38,Não,0.0,0.0
+PED-01164,2025-01-27,Moda,Sudeste,1,89.16,Sim,0.1,14.9
+PED-01165,2025-06-29,Beleza,Norte,1,72.32,Não,0.0,0.0
+PED-01166,2025-05-17,Casa e decoração,Sudeste,1,170.09,Sim,0.05,0.0
+PED-01167,2025-11-09,Eletrônicos,Nordeste,2,298.6,Não,0.0,19.9
+PED-01168,2025-04-27,Casa e decoração,Sul,1,107.19,Não,0.0,24.9
+PED-01169,2025-03-12,Livros,Sul,2,59.4,Não,0.0,9.9
+PED-01170,2025-01-18,Moda,Sudeste,1,103.93,Sim,0.15,19.9
+PED-01171,2025-03-13,Casa e decoração,Nordeste,1,364.93,Não,0.0,14.9
+PED-01172,2025-09-12,Moda,Sudeste,2,57.13,Não,0.0,9.9
+PED-01173,2025-10-05,Eletrônicos,Sul,1,349.82,Não,0.0,9.9
+PED-01174,2025-06-29,Moda,Sul,1,118.12,Sim,0.1,0.0
+PED-01175,2025-12-08,Casa e decoração,Nordeste,1,158.13,Não,0.0,24.9
+PED-01176,2025-05-04,Eletrônicos,Sudeste,1,176.29,Não,0.0,19.9
+PED-01177,2025-11-19,Casa e decoração,Norte,1,166.97,Não,0.0,9.9
+PED-01178,2025-06-22,Casa e decoração,Centro-Oeste,1,165.97,Não,0.0,0.0
+PED-01179,2025-01-02,Eletrônicos,Sul,1,462.8,Sim,0.1,14.9
+PED-01180,2025-09-01,Moda,Sul,1,105.03,Não,0.0,0.0
+PED-01181,2025-01-21,Casa e decoração,Centro-Oeste,1,153.45,Não,0.0,0.0
+PED-01182,2025-01-16,Moda,Centro-Oeste,1,111.01,Não,0.0,19.9
+PED-01183,2025-08-15,Eletrônicos,Sul,2,324.8,Não,0.0,24.9
+PED-01184,2025-11-20,Moda,Nordeste,1,92.1,Não,0.0,0.0
+PED-01185,2025-07-04,Casa e decoração,Norte,2,147.88,Não,0.0,24.9
+PED-01186,2025-09-25,Moda,Sul,1,66.06,Não,0.0,19.9
+PED-01187,2025-09-04,Moda,Sudeste,1,131.04,Não,0.0,24.9
+PED-01188,2025-05-08,Livros,Centro-Oeste,2,59.44,Sim,0.15,9.9
+PED-01189,2025-08-16,Moda,Centro-Oeste,1,55.73,Sim,0.1,19.9
+PED-01190,2025-10-07,Eletrônicos,Sudeste,1,364.18,Não,0.0,0.0
+PED-01191,2025-03-01,Beleza,Sudeste,3,76.52,Sim,0.1,19.9
+PED-01192,2025-12-11,Casa e decoração,Nordeste,2,110.46,Não,0.0,14.9
+PED-01193,2025-04-22,Livros,Sudeste,1,-1.0,Sim,0.05,9.9
+PED-01194,2025-04-09,Moda,Sudeste,2,112.14,Não,0.0,19.9
+PED-01195,2025-07-24,Beleza,Sudeste,1,86.76,Não,0.0,0.0
+PED-01196,2025-09-13,Moda,Sudeste,1,83.65,Sim,0.1,0.0
+PED-01197,2025-06-03,Moda,Centro-Oeste,2,109.69,Não,0.0,0.0
+PED-01198,2025-06-09,Casa e decoração,Sul,1,127.04,Não,0.0,24.9
+PED-01199,2025-05-09,Beleza,Sul,1,71.73,Sim,0.1,19.9
+PED-01200,2025-03-30,Eletrônicos,Sudeste,1,331.41,Não,0.0,9.9
+PED-01201,2025-03-03,Casa e decoração,Sul,3,113.12,Sim,0.15,19.9
+PED-01202,2025-10-10,Beleza,Nordeste,1,74.19,Não,0.0,0.0
+PED-01203,2025-01-11,Livros,Sudeste,1,49.07,Sim,0.1,19.9
+PED-01204,2025-07-19,Eletrônicos,Sul,2,698.06,Não,0.0,9.9
+PED-01205,2025-07-24,Eletrônicos,Centro-Oeste,1,232.84,Sim,0.05,19.9
+PED-01206,2025-09-07,Beleza,Sudeste,1,132.32,Não,0.0,19.9
+PED-01207,2025-09-03,Livros,Sudeste,1,70.05,Sim,0.15,0.0
+PED-01208,2025-09-13,Beleza,Sudeste,1,120.39,Não,0.0,0.0
+PED-01209,2025-07-02,Eletrônicos,Centro-Oeste,2,612.47,Não,0.0,9.9
+PED-01210,2025-01-06,Casa e decoração,Nordeste,1,60.58,Sim,0.05,14.9
+PED-01211,2025-10-25,Eletrônicos,Sudeste,1,251.34,Não,0.0,19.9
+PED-01212,2025-09-07,Beleza,Nordeste,1,115.79,Não,0.0,0.0
+PED-01213,2025-12-20,Moda,Centro-Oeste,1,89.75,Sim,0.05,0.0
+PED-01214,2025-10-10,Casa e decoração,Sudeste,1,165.17,Sim,0.2,19.9
+PED-01215,2025-03-08,Moda,Centro-Oeste,2,47.26,Sim,0.05,0.0
+PED-01216,2025-03-21,Eletrônicos,Nordeste,1,489.38,Sim,0.05,0.0
+PED-01217,2025-02-27,Livros,Nordeste,1,46.73,Não,0.0,0.0
+PED-01218,2025-10-14,Moda,Sudeste,1,49.54,Não,0.0,0.0
+PED-01219,2025-04-21,Moda,Sudeste,2,68.73,Não,0.0,24.9
+PED-01220,2025-01-07,Casa e decoração,Norte,2,227.6,Não,0.0,0.0
+PED-01221,2025-12-09,Beleza,Sudeste,1,78.53,Não,0.0,0.0
+PED-01222,2025-11-22,Casa e decoração,Sudeste,1,107.89,Sim,0.1,19.9
+PED-01223,2025-12-15,Moda,Sul,1,197.12,Não,0.0,0.0
+PED-01224,2025-09-18,Beleza,Nordeste,1,87.71,Não,0.0,14.9
+PED-01225,2025-12-28,Moda,Sudeste,1,85.63,Não,0.0,14.9
+PED-01226,2025-03-17,Beleza,Norte,3,59.92,Não,0.0,9.9
+PED-01227,2025-11-26,Moda,Sudeste,1,119.29,Não,0.0,9.9
+PED-01228,2025-03-27,Casa e decoração,Sul,1,111.38,Não,0.0,14.9
+PED-01229,2025-12-12,Moda,Nordeste,1,103.48,Não,0.0,19.9
+PED-01230,2025-04-15,Casa e decoração,Sudeste,1,84.29,Não,0.0,9.9
+PED-01231,2025-12-25,Livros,Sudeste,2,27.13,Não,0.0,0.0
+PED-01232,2025-11-06,Casa e decoração,Nordeste,1,179.02,Sim,0.05,9.9
+PED-01233,2025-01-11,Eletrônicos,Sudeste,2,151.0,Não,0.0,19.9
+PED-01234,2025-11-13,Eletrônicos,Sul,2,231.91,Não,0.0,14.9
+PED-01235,2025-10-24,Eletrônicos,Nordeste,2,299.55,Sim,0.1,24.9
+PED-01236,2025-08-20,Casa e decoração,Sudeste,3,88.39,Não,0.0,19.9
+PED-01237,2025-09-13,Eletrônicos,Nordeste,1,215.23,Sim,0.15,0.0
+PED-01238,2025-01-24,Eletrônicos,Sudeste,2,220.21,Não,0.0,14.9
+PED-01239,2025-08-30,Moda,Sudeste,1,106.23,Sim,0.15,19.9
+PED-01240,2025-03-20,Casa e decoração,Sudeste,1,84.49,Sim,0.1,14.9
+PED-01241,2025-07-06,Casa e decoração,Nordeste,1,124.52,Não,0.0,9.9
+PED-01242,2025-05-22,Livros,Centro-Oeste,1,52.12,Sim,0.15,14.9
+PED-01243,2025-11-20,Casa e decoração,Sul,2,81.02,Sim,0.1,0.0
+PED-01244,2025-08-17,Eletrônicos,Sudeste,1,262.42,Não,0.0,9.9
+PED-01245,2025-03-13,Eletrônicos,Sul,1,151.38,Sim,0.15,14.9
+PED-01246,2025-02-22,Eletrônicos,Sudeste,1,354.37,Sim,0.05,24.9
+PED-01247,2025-10-23,Moda,Nordeste,2,85.84,Não,0.0,24.9
+PED-01248,2025-10-31,Beleza,Sudeste,3,54.04,Sim,0.1,0.0
+PED-01249,2025-01-12,Casa e decoração,Sudeste,1,248.2,Sim,0.1,14.9
+PED-01250,2025-05-16,Eletrônicos,Centro-Oeste,1,230.69,Não,0.0,0.0
+PED-01251,2025-05-05,Casa e decoração,Centro-Oeste,1,100.71,Não,0.0,0.0
+PED-01252,2025-03-03,Eletrônicos,Sudeste,3,167.99,Não,0.0,0.0
+PED-01253,2025-07-21,Eletrônicos,Sul,1,399.29,Não,0.0,0.0
+PED-01254,2025-09-27,Eletrônicos,Sul,2,187.93,Sim,0.05,0.0
+PED-01255,2025-09-20,Casa e decoração,Nordeste,1,93.02,Não,0.0,0.0
+PED-01256,2025-05-03,Eletrônicos,Sul,1,404.09,Não,0.0,19.9
+PED-01257,2025-08-23,Moda,Norte,3,75.12,Não,0.0,0.0
+PED-01258,2025-11-08,Eletrônicos,Centro-Oeste,1,536.28,Não,0.0,9.9
+PED-01259,2025-09-21,Moda,Nordeste,1,78.38,Sim,0.05,19.9
+PED-01260,2025-08-01,Livros,Nordeste,1,54.79,Não,0.0,9.9
+PED-01261,2025-10-25,Casa e decoração,Sul,1,100.17,Não,0.0,14.9
+PED-01262,2025-07-04,Moda,Sudeste,1,97.79,Não,0.0,0.0
+PED-01263,2025-10-11,Moda,Sudeste,1,77.96,Sim,0.15,14.9
+PED-01264,2025-03-13,Moda,Nordeste,1,43.86,Sim,0.1,0.0
+PED-01265,2025-03-14,Beleza,Sudeste,1,87.54,Não,0.0,19.9
+PED-01266,2025-05-29,Eletrônicos,Nordeste,1,178.07,Não,0.0,24.9
+PED-01267,2025-02-20,Moda,Sudeste,1,49.35,Sim,0.1,14.9
+PED-01268,2025-09-23,Moda,Sudeste,1,105.29,Não,0.0,0.0
+PED-01269,2025-09-20,Moda,Sudeste,1,81.18,Não,0.0,0.0
+PED-01270,2025-06-01,Beleza,Sul,1,42.99,Sim,0.1,0.0
+PED-01271,2025-05-13,Livros,Nordeste,2,50.46,Não,0.0,14.9
+PED-01272,2025-08-22,Moda,Sudeste,1,75.62,Sim,0.15,0.0
+PED-01273,2025-11-07,Moda,Sudeste,2,92.8,Não,0.0,24.9
+PED-01274,2025-11-29,Casa e decoração,Sul,1,160.74,Não,0.0,9.9
+PED-01275,2025-08-30,Eletrônicos,Nordeste,1,265.14,Não,0.0,14.9
+PED-01276,2025-05-12,Moda,Sul,1,107.6,Não,0.0,19.9
+PED-01277,2025-11-29,Moda,Sul,1,70.06,Sim,0.1,0.0
+PED-01278,2025-06-28,Beleza,Sudeste,1,85.08,Não,0.0,0.0
+PED-01279,2025-11-20,Casa e decoração,Sul,3,122.1,Não,0.0,14.9
+PED-01280,2025-04-25,Eletrônicos,Sul,2,213.56,Sim,0.15,14.9
+PED-01281,2025-01-30,Eletrônicos,Nordeste,1,307.97,Não,0.0,0.0
+PED-01282,2025-11-07,Beleza,Nordeste,1,81.37,Não,0.0,0.0
+PED-01283,2025-11-15,Beleza,Sudeste,1,159.14,Não,0.0,0.0
+PED-01284,2025-01-18,Moda,Sudeste,2,144.3,Não,0.0,14.9
+PED-01285,2025-09-21,Eletrônicos,Sudeste,2,207.78,Não,0.0,19.9
+PED-01286,2025-10-10,Beleza,Sudeste,1,63.63,Não,0.0,14.9
+PED-01287,2025-12-16,Moda,Norte,1,84.42,Não,0.0,19.9
+PED-01288,2025-11-15,Beleza,Sudeste,1,75.43,Não,0.0,14.9
+PED-01289,2025-04-22,Casa e decoração,Nordeste,1,214.52,Não,0.0,24.9
+PED-01290,2025-05-31,Moda,Sudeste,1,104.95,Sim,0.1,0.0
+PED-01291,2025-01-02,Eletrônicos,Centro-Oeste,4,403.21,Sim,0.2,14.9
+PED-01292,2025-05-15,Eletrônicos,Sul,1,315.13,Não,0.0,0.0
+PED-01293,2025-12-21,Casa e decoração,Norte,1,111.58,Não,0.0,19.9
+PED-01294,2025-01-15,Casa e decoração,Sudeste,3,123.57,Sim,0.15,14.9
+PED-01295,2025-11-12,Casa e decoração,Nordeste,1,427.36,Não,0.0,14.9
+PED-01296,2025-05-17,Livros,Norte,1,31.73,Não,0.0,0.0
+PED-01297,2025-04-10,Casa e decoração,Sudeste,1,207.44,Não,0.0,0.0
+PED-01298,2025-05-03,Beleza,Sudeste,1,57.76,Não,0.0,14.9
+PED-01299,2025-07-02,Casa e decoração,Sudeste,1,86.95,Não,0.0,19.9
+PED-01300,2025-02-02,Casa e decoração,Sul,1,87.74,Sim,0.1,0.0
+PED-01301,2025-01-09,Casa e decoração,Centro-Oeste,1,107.41,Não,0.0,14.9
+PED-01302,2025-07-21,Livros,Norte,1,52.13,Sim,0.1,24.9
+PED-01303,2025-01-05,Moda,Nordeste,1,65.1,Não,0.0,19.9
+PED-01304,2025-04-13,Moda,Sudeste,2,197.5,Não,0.0,19.9
+PED-01305,2025-10-19,Eletrônicos,Nordeste,2,483.88,Não,0.0,0.0
+PED-01306,2025-10-16,Beleza,Norte,1,133.84,Não,0.0,0.0
+PED-01307,2025-12-07,Casa e decoração,Centro-Oeste,1,141.91,Sim,0.05,9.9
+PED-01308,2025-07-04,Casa e decoração,Sul,1,111.38,Não,0.0,24.9
+PED-01309,2025-07-17,Moda,Sudeste,1,177.57,Sim,0.05,0.0
+PED-01310,2025-04-19,Moda,Sudeste,2,73.16,Sim,0.05,14.9
+PED-01311,2025-05-01,Casa e decoração,Sul,2,31.51,Não,0.0,0.0
+PED-01312,2025-06-20,Beleza,Sul,3,79.73,Não,0.0,9.9
+PED-01313,2025-06-18,Moda,Norte,3,219.27,Não,0.0,19.9
+PED-01314,2025-05-30,Moda,Sudeste,1,34.3,Sim,0.15,0.0
+PED-01315,2025-10-24,Moda,Nordeste,1,134.6,Sim,0.15,14.9
+PED-01316,2025-12-04,Eletrônicos,Nordeste,1,291.11,Sim,0.2,9.9
+PED-01317,2025-08-04,Casa e decoração,Sudeste,1,150.32,Sim,0.1,14.9
+PED-01318,2025-12-22,Moda,Sul,4,133.86,Não,0.0,14.9
+PED-01319,2025-01-26,Moda,Sudeste,1,64.12,Sim,0.05,14.9
+PED-01320,2025-07-10,Livros,Nordeste,1,102.45,Sim,0.1,0.0
+PED-01321,2025-12-15,Moda,Norte,1,124.46,Não,0.0,14.9
+PED-01322,2025-01-23,Moda,Sudeste,1,107.75,Sim,0.1,0.0
+PED-01323,2025-03-05,Beleza,Sul,1,66.93,Não,0.0,0.0
+PED-01324,2025-11-15,Casa e decoração,Sudeste,1,84.94,Não,0.0,0.0
+PED-01325,2025-04-06,Eletrônicos,Sudeste,1,261.43,Não,0.0,0.0
+PED-01326,2025-05-11,Moda,Nordeste,1,58.61,Sim,0.15,14.9
+PED-01327,2025-11-06,Livros,Sudeste,1,29.29,Não,0.0,0.0
+PED-01328,2025-08-29,Moda,Centro-Oeste,1,79.89,Não,0.0,0.0
+PED-01329,2025-08-17,Moda,Sul,1,183.7,Não,0.0,9.9
+PED-01330,2025-12-11,Casa e decoração,Sudeste,3,121.46,Não,0.0,14.9
+PED-01331,2025-05-03,Livros,Sul,1,49.47,Sim,0.15,19.9
+PED-01332,2025-06-12,Eletrônicos,Sudeste,1,345.74,Não,0.0,24.9
+PED-01333,2025-09-09,Casa e decoração,Sul,1,105.91,Não,0.0,14.9
+PED-01334,2025-04-28,Casa e decoração,Nordeste,1,86.57,Não,0.0,0.0
+PED-01335,2025-01-18,Livros,Nordeste,1,70.2,Sim,0.1,14.9
+PED-01336,2025-03-28,Casa e decoração,Nordeste,1,92.08,Sim,0.05,19.9
+PED-01337,2025-12-17,Moda,Sul,1,116.55,Não,0.0,9.9
+PED-01338,2025-10-18,Eletrônicos,Sudeste,2,614.66,Não,0.0,19.9
+PED-01339,2025-03-27,Casa e decoração,Sudeste,1,94.37,Não,0.0,0.0
+PED-01340,2025-11-25,Beleza,Sul,1,86.75,Não,0.0,14.9
+PED-01341,2025-08-16,Casa e decoração,Sudeste,1,129.18,Sim,0.1,14.9
+PED-01342,2025-12-14,Moda,Sul,2,74.72,Não,0.0,19.9
+PED-01343,2025-01-08,Moda,Sul,2,86.62,Não,0.0,0.0
+PED-01344,2025-03-05,Livros,Norte,1,20.13,Não,0.0,0.0
+PED-01345,2025-10-26,Casa e decoração,Sul,1,115.33,Sim,0.05,14.9
+PED-01346,2025-01-03,Eletrônicos,Sudeste,1,464.11,Não,0.0,14.9
+PED-01347,2025-09-15,Casa e decoração,Nordeste,1,146.02,Sim,0.1,9.9
+PED-01348,2025-04-21,Moda,Nordeste,1,77.94,Não,0.0,0.0
+PED-01349,2025-06-10,Moda,Sudeste,2,123.63,Sim,0.2,24.9
+PED-01350,2025-07-08,Beleza,Nordeste,2,135.8,Não,0.0,14.9
+PED-01351,2025-04-15,Casa e decoração,Nordeste,1,265.88,Sim,0.15,19.9
+PED-01352,2025-02-06,Eletrônicos,Sudeste,1,363.76,Não,0.0,0.0
+PED-01353,2025-06-16,Eletrônicos,Centro-Oeste,1,403.68,Não,0.0,0.0
+PED-01354,2025-09-06,Casa e decoração,Sudeste,1,180.74,Não,0.0,0.0
+PED-01355,2025-02-10,Moda,Norte,1,126.76,Não,0.0,14.9
+PED-01356,2025-08-31,Moda,Centro-Oeste,1,100.15,Não,0.0,19.9
+PED-01357,2025-04-24,Casa e decoração,Sudeste,2,150.56,Sim,0.2,14.9
+PED-01358,2025-09-16,Livros,Sudeste,2,85.26,Sim,0.1,24.9
+PED-01359,2025-01-19,Beleza,Sudeste,2,102.85,Não,0.0,19.9
+PED-01360,2025-09-20,Livros,Sudeste,1,38.71,Não,0.0,0.0
+PED-01361,2025-01-03,Moda,Centro-Oeste,1,55.87,Sim,0.15,19.9
+PED-01362,2025-05-01,Eletrônicos,Sul,2,231.83,Não,0.0,19.9
+PED-01363,2025-08-21,Eletrônicos,Sul,1,383.47,Sim,0.15,9.9
+PED-01364,2025-12-14,Casa e decoração,Sudeste,1,222.87,Sim,0.15,0.0
+PED-01365,2025-07-13,Casa e decoração,Nordeste,1,123.37,Não,0.0,0.0
+PED-01366,2025-02-15,Eletrônicos,Sul,1,333.2,Sim,0.1,9.9
+PED-01367,2025-12-06,Eletrônicos,Sul,1,266.07,Não,0.0,0.0
+PED-01368,2025-01-23,Casa e decoração,Nordeste,1,193.38,Sim,0.15,24.9
+PED-01369,2025-04-25,Casa e decoração,Sudeste,1,126.04,Não,0.0,0.0
+PED-01370,2025-07-16,Livros,Sudeste,1,48.17,Não,0.0,0.0
+PED-01371,2025-06-14,Livros,Nordeste,1,22.64,Sim,0.1,14.9
+PED-01372,2025-07-12,Casa e decoração,Sul,1,80.87,Sim,0.15,19.9
+PED-01373,2025-05-02,Casa e decoração,Sudeste,1,167.66,Sim,0.1,0.0
+PED-01374,2025-02-24,Moda,Sudeste,1,89.94,Sim,0.05,0.0
+PED-01375,2025-01-21,Livros,Norte,1,39.41,Não,0.0,19.9
+PED-01376,2025-11-17,Moda,Sudeste,2,90.09,Sim,0.05,0.0
+PED-01377,2025-07-06,Casa e decoração,Centro-Oeste,1,175.52,Não,0.0,0.0
+PED-01378,2025-12-02,Casa e decoração,Sudeste,2,180.48,Não,0.0,19.9
+PED-01379,2025-03-01,Moda,Nordeste,1,79.04,Não,0.0,0.0
+PED-01380,2025-11-09,Eletrônicos,Sudeste,3,160.24,Não,0.0,9.9
+PED-01381,2025-04-07,Moda,Sul,2,120.63,Não,0.0,9.9
+PED-01382,2025-04-20,Eletrônicos,Sudeste,1,381.21,Sim,0.1,9.9
+PED-01383,2025-01-30,Moda,Nordeste,1,60.87,Não,0.0,14.9
+PED-01384,2025-08-23,Moda,Sudeste,1,101.52,Não,0.0,0.0
+PED-01385,2025-12-14,Eletrônicos,Nordeste,1,389.84,Sim,0.1,14.9
+PED-01386,2025-04-24,Beleza,Sudeste,1,63.27,Sim,0.2,14.9
+PED-01387,2025-08-08,Livros,Centro-Oeste,1,50.38,Não,0.0,24.9
+PED-01388,2025-12-23,Casa e decoração,Sudeste,1,163.01,Não,0.0,9.9
+PED-01389,2025-06-20,Beleza,Sul,1,60.24,Não,0.0,0.0
+PED-01390,2025-04-02,Livros,Sul,1,50.39,Sim,0.15,9.9
+PED-01391,2025-04-09,Livros,Sudeste,1,77.95,Sim,0.05,9.9
+PED-01392,2025-12-30,Beleza,Sudeste,2,52.03,Não,0.0,0.0
+PED-01393,2025-10-10,Eletrônicos,Sudeste,1,235.13,Não,0.0,24.9
+PED-01394,2025-04-28,Livros,Nordeste,2,71.74,Não,0.0,9.9
+PED-01395,2025-01-12,Moda,Sudeste,1,125.81,Não,0.0,19.9
+PED-01396,2025-06-07,Moda,Nordeste,1,136.94,Sim,0.1,9.9
+PED-01397,2025-11-12,Moda,Centro-Oeste,4,123.87,Não,0.0,19.9
+PED-01398,2025-07-10,Moda,Sudeste,1,90.42,Não,0.0,24.9
+PED-01399,2025-09-05,Moda,Sul,2,119.46,Não,0.0,14.9
+PED-01400,2025-01-06,Moda,Centro-Oeste,1,126.43,Não,0.0,9.9
+PED-01401,2025-05-03,Casa e decoração,Norte,2,64.75,Não,0.0,0.0
+PED-01402,2025-01-28,Eletrônicos,Sudeste,1,268.17,Não,0.0,14.9
+PED-01403,2025-11-26,Moda,Sudeste,1,145.93,Não,0.0,9.9
+PED-01404,2025-12-02,Livros,Sudeste,1,75.66,Sim,0.05,9.9
+PED-01405,2025-11-21,Beleza,Norte,1,37.45,Não,0.0,0.0
+PED-01406,2025-04-26,Moda,Nordeste,2,49.67,Sim,0.15,9.9
+PED-01407,2025-03-19,Eletrônicos,Sudeste,1,255.17,Não,0.0,9.9
+PED-01408,2025-12-19,Casa e decoração,Sudeste,2,109.31,Não,0.0,0.0
+PED-01409,2025-03-16,Livros,Sudeste,1,30.75,Não,0.0,14.9
+PED-01410,2025-02-16,Eletrônicos,Centro-Oeste,1,179.3,Sim,0.1,0.0
+PED-01411,2025-08-31,Casa e decoração,Nordeste,1,336.23,Não,0.0,19.9
+PED-01412,2025-06-10,Casa e decoração,Nordeste,1,105.26,Não,0.0,0.0
+PED-01413,2025-03-23,Casa e decoração,Centro-Oeste,1,255.49,Não,0.0,0.0
+PED-01414,2025-10-07,Casa e decoração,Norte,1,178.24,Não,0.0,9.9
+PED-01415,2025-09-18,Casa e decoração,Sul,2,105.68,Não,0.0,9.9
+PED-01416,2025-05-13,Beleza,Sudeste,2,63.96,Sim,0.15,9.9
+PED-01417,2025-06-08,Moda,Sudeste,1,257.99,Sim,0.1,0.0
+PED-01418,2025-04-04,Moda,Nordeste,1,153.82,Sim,0.1,24.9
+PED-01419,2025-12-01,Casa e decoração,Sudeste,1,138.13,Sim,0.1,19.9
+PED-01420,2025-11-27,Casa e decoração,Centro-Oeste,1,137.63,Sim,0.15,0.0
+PED-01421,2025-07-02,Casa e decoração,Norte,1,153.27,Não,0.0,0.0
+PED-01422,2025-11-25,Casa e decoração,Sul,2,115.32,Sim,0.1,0.0
+PED-01423,2025-07-02,Moda,Nordeste,1,83.84,Não,0.0,19.9
+PED-01424,2025-07-19,Eletrônicos,Nordeste,1,255.64,Não,0.0,14.9
+PED-01425,2025-11-06,Livros,Nordeste,1,68.91,Sim,0.1,0.0
+PED-01426,2025-01-20,Casa e decoração,Sudeste,2,163.21,Sim,0.15,14.9
+PED-01427,2025-07-25,Eletrônicos,Nordeste,1,194.22,Não,0.0,24.9
+PED-01428,2025-03-14,Casa e decoração,Sul,1,388.42,Não,0.0,0.0
+PED-01429,2025-03-27,Moda,Nordeste,3,106.65,Sim,0.15,9.9
+PED-01430,2025-04-17,Moda,Sudeste,1,185.23,Sim,0.1,19.9
+PED-01431,2025-09-26,Livros,Sul,1,34.97,Sim,0.15,9.9
+PED-01432,2025-01-03,Beleza,Nordeste,3,108.11,Não,0.0,0.0
+PED-01433,2025-07-04,Beleza,Centro-Oeste,2,55.98,Não,0.0,24.9
+PED-01434,2025-12-09,Livros,Norte,1,38.36,Sim,0.15,9.9
+PED-01435,2025-07-25,Livros,Norte,1,28.24,Sim,0.05,0.0
+PED-01436,2025-11-20,Beleza,Sudeste,1,99.72,Sim,0.15,0.0
+PED-01437,2025-09-20,Casa e decoração,Sudeste,1,188.89,Não,0.0,0.0
+PED-01438,2025-08-02,Casa e decoração,Sul,1,162.37,Não,0.0,0.0
+PED-01439,2025-08-20,Moda,Nordeste,1,33.1,Sim,0.1,0.0
+PED-01440,2025-11-08,Moda,Sudeste,1,197.78,Não,0.0,9.9
+PED-01441,2025-10-21,Livros,Centro-Oeste,1,37.45,Não,0.0,19.9
+PED-01442,2025-02-04,Casa e decoração,Norte,1,147.62,Sim,0.1,19.9
+PED-01443,2025-09-21,Eletrônicos,Sudeste,3,661.56,Não,0.0,0.0
+PED-01444,2025-05-18,Livros,Nordeste,1,28.02,Sim,0.05,9.9
+PED-01445,2025-08-26,Beleza,Sudeste,2,145.35,Sim,0.1,19.9
+PED-01446,2025-03-28,Casa e decoração,Sudeste,2,43.47,Sim,0.15,19.9
+PED-01447,2025-01-11,Eletrônicos,Nordeste,1,386.96,Não,0.0,14.9
+PED-01448,2025-02-27,Moda,Centro-Oeste,1,246.14,Não,0.0,0.0
+PED-01449,2025-12-20,Beleza,Centro-Oeste,1,78.12,Não,0.0,0.0
+PED-01450,2025-11-08,Moda,Sudeste,1,68.29,Sim,0.1,0.0
+PED-01451,2025-02-21,Eletrônicos,Sudeste,1,134.65,Não,0.0,0.0
+PED-01452,2025-08-30,Moda,Nordeste,1,140.51,Não,0.0,14.9
+PED-01453,2025-09-25,Eletrônicos,Nordeste,2,661.81,Não,0.0,24.9
+PED-01454,2025-08-27,Moda,Sudeste,1,129.94,Sim,0.15,24.9
+PED-01455,2025-02-22,Livros,Sul,1,34.38,Sim,0.05,14.9
+PED-01456,2025-07-10,Eletrônicos,Nordeste,1,289.34,Não,0.0,9.9
+PED-01457,2025-07-25,Casa e decoração,Nordeste,1,213.77,Sim,0.1,14.9
+PED-01458,2025-08-28,Livros,Sudeste,1,68.81,Sim,0.1,0.0
+PED-01459,2025-09-14,Moda,Norte,2,86.37,Não,0.0,19.9
+PED-01460,2025-08-02,Eletrônicos,Nordeste,1,198.01,Não,0.0,0.0
+PED-01461,2025-11-19,Livros,Nordeste,2,68.96,Não,0.0,14.9
+PED-01462,2025-12-07,Casa e decoração,Sudeste,1,264.35,Sim,0.15,0.0
+PED-01463,2025-01-11,Moda,Centro-Oeste,1,147.14,Não,0.0,14.9
+PED-01464,2025-12-22,Moda,Sudeste,1,58.65,Não,0.0,14.9
+PED-01465,2025-11-07,Eletrônicos,Centro-Oeste,1,321.91,Sim,0.1,0.0
+PED-01466,2025-01-18,Moda,Sudeste,1,93.97,Sim,0.15,19.9
+PED-01467,2025-04-15,Casa e decoração,Sudeste,1,84.3,Sim,0.1,0.0
+PED-01468,2025-05-13,Moda,Nordeste,1,51.53,Não,0.0,0.0
+PED-01469,2025-09-06,Casa e decoração,Sudeste,1,99.53,Não,0.0,0.0
+PED-01470,2025-08-04,Eletrônicos,Sudeste,1,97.47,Não,0.0,9.9
+PED-01471,2025-12-26,Casa e decoração,Nordeste,1,267.69,Sim,0.1,24.9
+PED-01472,2025-10-28,Moda,Sudeste,1,47.12,Não,0.0,0.0
+PED-01473,2025-11-02,Eletrônicos,Sudeste,2,143.41,Não,0.0,19.9
+PED-01474,2025-04-05,Beleza,Nordeste,3,59.3,Não,0.0,0.0
+PED-01475,2025-07-08,Casa e decoração,Nordeste,2,162.67,Sim,0.15,19.9
+PED-01476,2025-12-19,Moda,Sul,1,77.5,Não,0.0,0.0
+PED-01477,2025-04-18,Casa e decoração,Nordeste,1,123.65,Não,0.0,14.9
+PED-01478,2025-03-01,Moda,Norte,1,97.34,Sim,0.15,0.0
+PED-01479,2025-01-02,Eletrônicos,Sul,1,317.92,Não,0.0,19.9
+PED-01480,2025-08-10,Moda,Sul,2,134.08,Não,0.0,14.9
+PED-01481,2025-12-13,Moda,Sudeste,1,80.41,Não,0.0,24.9
+PED-01482,2025-07-19,Beleza,Nordeste,1,62.77,Não,0.0,19.9
+PED-01483,2025-08-20,Eletrônicos,Sudeste,2,170.13,Não,0.0,9.9
+PED-01484,2025-02-24,Moda,Nordeste,4,115.83,Não,0.0,0.0
+PED-01485,2025-05-31,Moda,Sul,1,277.51,Não,0.0,0.0
+PED-01486,2025-05-12,Casa e decoração,Nordeste,1,58.25,Não,0.0,19.9
+PED-01487,2025-04-20,Moda,Sudeste,1,123.48,Não,0.0,14.9
+PED-01488,2025-03-29,Livros,Sudeste,1,70.7,Sim,0.2,19.9
+PED-01489,2025-02-11,,Sudeste,1,78.68,Sim,0.1,9.9
+PED-01490,2025-06-17,Livros,Sul,1,54.34,Sim,0.05,0.0
+PED-01491,2025-06-17,Eletrônicos,Nordeste,4,277.39,Não,0.0,14.9
+PED-01492,2025-08-10,Eletrônicos,Sudeste,1,385.81,Não,0.0,19.9
+PED-01493,2025-04-06,Eletrônicos,Sudeste,4,279.68,Não,0.0,0.0
+PED-01494,2025-04-19,Livros,Sudeste,3,35.87,Não,0.0,0.0
+PED-01495,2025-03-27,Casa e decoração,Sudeste,2,126.9,Sim,0.1,0.0
+PED-01496,2025-08-07,Moda,Sul,1,93.76,Sim,0.15,9.9
+PED-01497,2025-03-31,Eletrônicos,Sudeste,1,418.38,Não,0.0,9.9
+PED-01498,2025-05-23,Casa e decoração,Sudeste,1,197.38,Sim,0.1,14.9
+PED-01499,2025-08-03,Eletrônicos,Sul,2,251.49,Não,0.0,0.0
+PED-01500,2025-05-23,Beleza,Sudeste,2,130.25,Sim,0.05,19.9
+PED-00969,2025-11-13,Moda,Norte,1,100.48,Não,0.0,9.9
+PED-01265,2025-03-14,Beleza,Sudeste,1,87.54,Não,0.0,19.9
+PED-00682,2025-04-02,Moda,Sudeste,1,293.1,Não,0.0,9.9
+PED-01159,2025-03-05,Moda,Nordeste,1,197.01,Não,0.0,0.0
+PED-01306,2025-10-16,Beleza,Norte,1,133.84,Não,0.0,0.0
+PED-01187,2025-09-04,Moda,Sudeste,1,131.04,Não,0.0,24.9
+PED-00950,2025-01-06,Moda,Sul,1,70.92,Não,0.0,0.0
+PED-00866,2025-11-16,Eletrônicos,Nordeste,1,184.82,Não,0.0,9.9
