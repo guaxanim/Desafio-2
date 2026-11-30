@@ -1,14 +1,12 @@
 # Desafio 02 — Análise exploratória de vendas com Python
 
-[![Abrir notebook no Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
+[![Abrir notebook no Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://google.com)
 
 ## Integrantes da equipe
 
-**Preencher com os nomes reais dos integrantes antes de entregar.**
-
-- [Nome do integrante 1]
-- [Nome do integrante 2]
-- [Nome do integrante 3]
+- Eduarda Cristina Sousa Araujo
+- Isaac Farias de Oliveira
+- Thiago Pereira Diniz
 
 ## Tema e base de dados
 
@@ -87,7 +85,10 @@ O notebook foi executado integralmente e inclui as saídas geradas. Depois de ed
 
 Python facilitou a detecção de duplicados, limpeza reproduzível de registros, agrupamentos e a aplicação de testes estatísticos de forma auditável. Essas operações seriam mais trabalhosas de manter em planilhas conforme os dados crescem.
 
-**Divisão real do trabalho:** preencher com a contribuição de cada integrante (ex.: preparação dos dados, análise e gráficos, revisão do teste e escrita). Não declarar contribuições que não ocorreram.
+**Divisão real do trabalho:** 
+- Eduarda Cristina Sousa Araujo ficou responsável pela limpeza e preparação dos dados; 
+- Isaac Farias de Oliveira desenvolveu as análises estatísticas e os gráficos;
+- Thiago Pereira Diniz realizou a revisão dos testes e a redação da documentação.
 
 ## Limitações
 
