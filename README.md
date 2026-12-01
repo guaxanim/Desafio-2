@@ -1,6 +1,6 @@
 # Desafio 02 — Análise exploratória de vendas com Python
 
-[![Abrir notebook no Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://google.com)
+[![Abrir notebook no Google Colab][(https://colab.research.google.com/assets/colab-badge.svg)](https://google.com)](https://colab.research.google.com/github/guaxanim/Desafio-2/blob/main/analise_vendas_ecommerce.ipynb)
 
 ## Integrantes da equipe
 
